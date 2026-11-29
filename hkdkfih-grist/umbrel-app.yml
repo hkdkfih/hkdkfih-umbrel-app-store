@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Grist
-version: "1.7.22"
+version: "1.7.23"
 tagline: The evolution of spreadsheets
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-grist/icon.png
 description: >-
@@ -40,26 +40,38 @@ releaseNotes: >-
   New features
 
 
-  - Widget Creator. "Create your own" in the widget picker opens a code editor with a live preview, for writing a widget's HTML and JavaScript right in the document. Errors from the code show under the widget. Widgets made with the old Custom Widget Builder can switch over and keep their code. See the Widget Creator docs
+  - Math in Markdown cells. Markdown cells show LaTeX as typeset math, inline as $...$ or on its own line as $$...$$. Chemical formulas such as $\ce{H2O}$ work too, and screen readers can read the result
 
 
   Improvements
 
 
-  - Sorting
+  - UI/UX
 
-  - Under "More sort options", empty values can go first or last in any column. The old "Empty values last" did nothing on Date, Numeric, or Reference columns, where empties already sorted last. Existing saved sorts keep their order
+  - Column lists in the right panel get a filter box when there are more than 10 columns. Contributed
 
-  - Calendar
+  - Conditional style formulas can be edited in the expanded formula editor. Contributed
 
-  - In a narrow calendar widget, the toolbar wraps onto more lines instead of scrolling sideways, and the date title gets a line of its own below the buttons
+  - Custom widgets
 
-  - Imports
+  - Widgets made with the Widget Creator can now print themselves and show alert() and confirm() dialogs
+
+  - Small custom widgets no longer scroll sideways. Contributed
+
+  - Suggestions
+
+  - Accepting a suggestion applies all of its changes or none, and references to rows it adds point to the right rows
+
+  - Accessibility
+
+  - Keyboard focus stays in a side panel after changing something there, such as a widget's title. Contributed
+
+  - Sharing
 
   - …
 
 
-  Full release notes: https://github.com/gristlabs/grist-core/releases/tag/v1.7.22
+  Full release notes: https://github.com/gristlabs/grist-core/releases/tag/v1.7.23
 
 developer: Grist Labs
 website: https://www.getgrist.com/
