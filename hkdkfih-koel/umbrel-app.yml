@@ -12,7 +12,7 @@ folderAccess:
         readOnly: true
 category: media
 name: Koel
-version: "9.15.0"
+version: "10.0.0"
 tagline: A personal music streaming server that works
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-koel/icon.png
 description: >-
@@ -40,7 +40,27 @@ description: >-
   Storage: 1 GB → 5 GB
 
   Note: Plus space for your music library
-releaseNotes: ""
+releaseNotes: >-
+  - Welcome to Koel v10 (code-named Brahms). With 360 commits since v9.15.0, this is a BIG one. Here be highlights!
+
+
+  Kameleon theme
+
+
+  - Kameleon is a new theme that takes its colors from whatever is playing. The background and the highlight color follow the current song's album cover, so Koel looks different with every song.
+
+
+  Listening statistics
+
+
+  - Koel now has a Statistics screen. For the last 7 days, 30 days, 12 months, or all time, it shows the number of plays and the listening time, streaks, newly discovered songs and artists, listening by day, weekday, and hour, and the top artists, songs, albums, and genres.
+
+  - Koel used to only keep a play count and a "last played" time per song, so it now logs every play. The stats start from the moment of the upgrade.
+
+  - …
+
+
+  Full release notes: https://github.com/koel/koel/releases/tag/v10.0.0
 
 developer: Phan An
 website: https://koel.dev/
