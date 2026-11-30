@@ -10,7 +10,7 @@ environment:
     note: Set to 1 to subscribe to feeds on your local network, such as RSSHub running on this Umbrel.
 category: social
 name: Miniflux
-version: "2.3.5"
+version: "2.3.6"
 tagline: A minimalist and opinionated feed reader
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-miniflux/icon.png
 description: >-
@@ -53,18 +53,16 @@ releaseNotes: >-
   New features
 
 
-  - Added OpenID Connect admin role mapping: set OAUTH2_ADMIN_GROUP and OAUTH2_GROUP_CLAIM to grant or revoke the admin role at login based on the user's groups. The group claim is read from the user info response or the ID token, and OAUTH2_ADDITIONAL_SCOPES can request extra scopes from the provider.
+  - Added POST /v1/entries/{entryID}/share and DELETE /v1/entries/{entryID}/share to share and unshare entries through the API. Sharing returns the entry's share code, or the existing one if the entry is already shared. The Go client gains ShareEntry and UnshareEntry.
 
-  - Allowed WebAuthn/Passkeys as the only login method when DISABLE_LOCAL_AUTH is enabled. Register at least one passkey while another authentication method is still available before turning off local authentication.
+  - Brought the filters of GET /v1/entries/ids in line with GET /v1/entries: sorting, feed and category scope, time and ID boundaries, search, multiple statuses, tags, and visibility. The Go client's EntryIDsFilter supports the new filters.
 
-  - Added a force parameter to the feed refresh API endpoint (PUT /v1/feeds/{id}/refresh?force=true) to bypass the HTTP cache and reprocess existing entries, matching the forced refresh in the web UI. The Go client gains ForceRefreshFeed.
-
-  - Rejected invalid CSS selectors when saving rewrite and scraper rules, instead of silently ignoring them.
+  - Added a FreeBSD ARM64 binary (miniflux-freebsd-arm64) to the release builds.
 
   - …
 
 
-  Full release notes: https://github.com/miniflux/v2/releases/tag/2.3.5
+  Full release notes: https://github.com/miniflux/v2/releases/tag/2.3.6
 
 developer: Frédéric Guillot
 website: https://miniflux.app/

@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_WHITELIST: "/v1/*,/fever/*,/accounts/ClientLogin,/reader/api/0/*,/proxy/*,/feed-icon/*"
 
   web:
-    image: miniflux/miniflux:2.3.5@sha256:8fd6c3c434ecc3d4083306f83e03c0bb74c632e0f8378da5ead7e1773b0b89c9
+    image: miniflux/miniflux:2.3.6@sha256:80e9be0525e4aa9f73af94eeead7aa95bbbde719539ca0622ff9c344c6c7e4bf
     # image runs as 65534 (nobody); all state lives in Postgres
     restart: on-failure
     stop_grace_period: 1m
