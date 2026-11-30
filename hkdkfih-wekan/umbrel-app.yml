@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.36"
+version: "13.37"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,16 +47,26 @@ releaseNotes: >-
   In short
 
 
-  - Filtering a board by yourself as assignee now survives a page
+  - Jira imports from Jira Server and Data Center as formatted
 
-  - refresh, as filtering by anybody else already did.
+  - text, with its people, watchers, worklogs and attachments, checked against
+
+  - OpenProject's Jira Migrator. A list can be synced with OpenProject,
+
+  - Microsoft To Do, Google Tasks, KanbanFlow, Planka and Trello
+
+  - too. The Problems panel shows the latest History integrity check and opens
+
+  - Data health findings for review. Todoist projects can be imported, and
+
+  - their active tasks can sync into a WeKan list.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.36
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.37
 
 developer: WeKan Team
 website: https://wekan.fi/
