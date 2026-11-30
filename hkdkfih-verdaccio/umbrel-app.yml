@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: developer
 name: Verdaccio
-version: "7.1.2"
+version: "7.1.3"
 tagline: A lightweight private npm proxy registry
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-verdaccio/icon.png
 description: >-
@@ -50,30 +50,16 @@ releaseNotes: >-
 
   - Patch changes
 
-  - @verdaccio/middleware: Fix requests returning 404 when Verdaccio's Express application is mounted under
+  - @verdaccio/store: Fix the publish check against uplinks being skipped when publish.allow_offline is not set. ()
 
-  - a path such as /registry. The request logger now preserves the path Express
+  - The docs and the default config describe allow_offline: false as the default, but the publish path only looked into the uplinks when the key was set to false explicitly. With the key unset, a version that already exists on an uplink could be published locally instead of being refused with 409. An unset value now behaves like false, and allow_offline: true keeps skipping the lookup.
 
-  - uses to route requests while continuing to log the complete original URL. This
-
-  - restores web package listing, search, login, and registry API requests under the
-
-  - mount path, including when middleware plugins continue asynchronously.
-
-  - The default suppression of static-file and successful ping logs also works under
-
-  - the mount path; failed pings remain visible. No configuration changes are needed.
-
-  - The problem was reproduced on the 9.x development line at
-
-  - 9.0.0-next-9.45. The separate asynchronous web-routing failure reported in
-
-  - Verdaccio 6.x requires the fixes for that release line.
+  - @verdaccio/store: Publishing a version to a package that also exists on an uplink is only refused when the uplink already has that same version. ()
 
   - …
 
 
-  Full release notes: https://github.com/verdaccio/verdaccio/releases/tag/v7.1.2
+  Full release notes: https://github.com/verdaccio/verdaccio/releases/tag/v7.1.3
 
 developer: Verdaccio contributors
 website: https://verdaccio.org/
