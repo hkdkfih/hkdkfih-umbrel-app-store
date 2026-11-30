@@ -7,7 +7,7 @@ services:
       APP_PORT: 3000
 
   server:
-    image: huginn/huginn:v2026.11.27@sha256:cad54770d9e892193f14036c74fd58dab80e720fb0321add964a7b685e568b2d
+    image: huginn/huginn:v2026.11.30@sha256:8b211f0bdd09f6e3eb020b9487375f7a065e3db6584ddb47d400e938f9fe89b5
     # all-in-one image with its own MySQL; runs as root (upstream default)
     restart: on-failure
     stop_grace_period: 1m

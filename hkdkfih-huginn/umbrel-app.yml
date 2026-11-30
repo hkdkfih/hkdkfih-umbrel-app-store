@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: Huginn
-version: "2026.11.27"
+version: "2026.11.30"
 tagline: Build agents that monitor and act on your behalf
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-huginn/icon.png
 description: >-
@@ -31,14 +31,18 @@ description: >-
 
   Storage: 2 GB → 10 GB
 releaseNotes: >-
-  - This security release makes SlackAgent send webhook requests through OUTBOUND_PROXY when configured, including when Smokescreen is enabled in the official Docker images. Previously, SlackAgent could send requests directly despite that setting. This matters most on shared instances where users can configure Agents and the proxy blocks access to internal services.
+  - This security release strips Set-Cookie from restricted Agent web responses. On a shared instance with the default settings, this prevents a non-admin user's Agent from setting cookies on the Huginn origin. Instances that explicitly enable ALLOW_UNRESTRICTED_AGENT_WEB_RESPONSES allow those headers.
 
-  - Upgrade to this release if you rely on OUTBOUND_PROXY to restrict outbound requests. No new proxy settings or database migration are required.
+  - To connect or reauthorize an OAuth service, use the Services page. Huginn now starts authorization with a CSRF-protected POST. Bookmarks or scripts that start authorization with a GET request will receive a 404. Existing connections and provider callback URLs continue to work. No database migration is required.
 
-  - This release also updates Ruby and JavaScript dependencies and uses the npm lockfile for Docker builds.
+  - TelegramAgent preserves long runs of punctuation when splitting text and media captions. Its setup instructions identify which bot to start for private notifications.
+
+  - The uri_expand filter follows HTTP 308 redirects.
+
+  - …
 
 
-  Full release notes: https://github.com/huginn/huginn/releases/tag/v2026.11.27
+  Full release notes: https://github.com/huginn/huginn/releases/tag/v2026.11.30
 
 developer: Huginn
 website: https://github.com/huginn/huginn
