@@ -7,7 +7,7 @@ services:
       APP_PORT: 8978
 
   server:
-    image: dbeaver/cloudbeaver:26.2.5.2@sha256:ca5b72170e4247aaa60984d59efe4e979cb29c7ebfd351694fd56aaa1ad03d60
+    image: dbeaver/cloudbeaver:26.3.0@sha256:a5a7db2e9c0b7c657a148d97af1db8391f741124759278d8602f8ba4f4b636a0
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m
