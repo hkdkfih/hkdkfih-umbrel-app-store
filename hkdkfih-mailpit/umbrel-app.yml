@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: developer
 name: Mailpit
-version: "1.34.0"
+version: "1.34.1"
 tagline: Catch and inspect emails sent by your apps
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-mailpit/icon.png
 description: >-
@@ -44,20 +44,53 @@ description: >-
 
   Note: Storage grows with the number and size of messages kept (500 by default)
 releaseNotes: >-
-  - This release fixes a security vulnerability : a specially crafted message could crash Mailpit's SMTP server. Updating is recommended.
-
-  - It also includes a large number of smaller fixes and hardening changes from a review of the codebase. Almost all of them are under the hood: tighter limits on memory and CPU use, more careful parsing of messages and headers, and better handling of edge cases. For most users nothing should look or behave differently.
+  Security
 
 
-  A few changes may need attention when upgrading
+  - Stop remote stylesheet bookkeeping once the download budget is spent
+
+  - Harden the message screenshot iframe
 
 
-  - Flags and environment variables that have been deprecated for over two years have been removed. A relay config that still uses recipient-allowlist will now stop Mailpit from starting: rename it to allowed-recipients.
-
-  - …
+  Feature
 
 
-  Full release notes: https://github.com/axllent/mailpit/releases/tag/v1.34.0
+  - Display JSON-LD structured data in the message view
+
+
+  Chore
+
+
+  - Update Go dependencies
+
+  - Update node dependencies
+
+  - Update Github Actions dependencies
+
+
+  API
+
+
+  - Replace go-swagger with a generated OpenAPI 3.1 specification
+
+
+  Fix
+
+
+  - Preserve html element attributes in message screenshots
+
+  - Match and send the parsed address when auto-relaying
+
+  - Respect start & limit URL parameters when loading search results
+
+  - Send the time zone when loading more search results in the sidebar
+
+  - Limit the size, concurrency and memory use of HTML checks
+
+  - Bound the link check result cache
+
+
+  Full release notes: https://github.com/axllent/mailpit/releases/tag/v1.34.1
 
 developer: Ralph Slooten
 website: https://mailpit.axllent.org/
