@@ -11,7 +11,7 @@ services:
       PROXY_AUTH_WHITELIST: "/rest/fever/*,/accounts/ClientLogin,/reader/api/0/*"
 
   server:
-    image: athou/commafeed:7.5.3-h2@sha256:7316411f57065f9aa9840bd431e4cdd29c922a02b321ee259ce1af7e59bde33b
+    image: athou/commafeed:7.6.0-h2@sha256:a40707ce648aa85df2a9452b8887c1c024a7aff039fbc86fcf073ba0e1043fec
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m
