@@ -10,7 +10,7 @@ environment:
     note: Set to false to subscribe to feeds on your local network, such as RSSHub running on this Umbrel.
 category: social
 name: CommaFeed
-version: "7.6.0"
+version: "7.6.2"
 tagline: A Google Reader inspired self-hosted RSS reader
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-commafeed/icon.png
 description: >-
@@ -51,32 +51,10 @@ description: >-
 
   Note: Storage grows with the number of feeds and how long entries are kept
 releaseNotes: >-
-  - Add support for OpenID Connect (OIDC) authentication. See the README for configuration instructions
-
-  - CommaFeed-specific feed settings are now kept when exporting and importing OPML files
-
-  - Remove support for legacy JEXL filters, which were no longer applied since 7.0.0
-
-  - Fix favicons not being found for websites that use a trailing whitespace in their links
-
-  - Fix scrolling to entries that are out of range never completing
-
-  - Prevent timeout errors when fetching favicons through the Fever API
-
-  - Improve database performance by adding missing indexes, batching statements and skipping entries that are already in
-
-  - the desired read state when marking entries as read
-
-  - Prevent the database cleanup from timing out when scanning for orphaned contents
-
-  - Upgrade to Quarkus 4
-
-  - Security: TLS certificates are no longer trusted blindly when fetching feeds, favicons, proxied images and sending push
-
-  - …
+  - Fix logout for OIDC providers without a logout endpoint
 
 
-  Full release notes: https://github.com/Athou/commafeed/releases/tag/7.6.0
+  Full release notes: https://github.com/Athou/commafeed/releases/tag/7.6.2
 
 developer: Athou
 website: https://www.commafeed.com/
