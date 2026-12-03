@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.37"
+version: "13.40"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,26 +47,28 @@ releaseNotes: >-
   In short
 
 
-  - Jira imports from Jira Server and Data Center as formatted
+  - Native WeKan board imports preserve required list fields
 
-  - text, with its people, watchers, worklogs and attachments, checked against
+  - and handle Notion and Planka synchronization metadata. Multiline
 
-  - OpenProject's Jira Migrator. A list can be synced with OpenProject,
+  - board labels save correctly. OpenProject transfers preserve assignees and
 
-  - Microsoft To Do, Google Tasks, KanbanFlow, Planka and Trello
+  - milestone dates and budgets. List Sync can write back compatible type
 
-  - too. The Problems panel shows the latest History integrity check and opens
+  - changes and budget choices.
 
-  - Data health findings for review. Todoist projects can be imported, and
+  - Jira transfers retain description panels and API exports preserve inline
 
-  - their active tasks can sync into a WeKan list.
+  - formatting. List Sync can also read and update Jira start dates. The
+
+  - Univention App Center package starts with the shell-free WeKan image.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.37
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.40
 
 developer: WeKan Team
 website: https://wekan.fi/
