@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: OliveTin
-version: "3000.22.0"
+version: "3000.23.0"
 tagline: Safe, simple buttons for your shell commands
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-olivetin/icon.png
 description: >-
@@ -34,46 +34,36 @@ releaseNotes: >-
   Security
 
 
-  - security: GHSA-fxmj-cjvj-x372 (HIGH) separate oauth state from session
+  - fix(release): release and list security: commits, and document their format
 
-  - security: GHSA-fxmj-cjvj-x372 harden oauth session issuance
+  - security: GHSA-682r-vp23-j9gj (HIGH) bound the in-memory execution log history
 
-  - security: GHSA-gp3q-q8qg-j4xf (HIGH) keep JWKS refresh alive
+  - security: GHSA-9q82-wjpr-32jm (CRIT) require login for every API call when guests must log in
+
+  - security: GHSA-gjm6-x9mg-qxpj (MED) keep webhook shell restrictions across triggers
+
+  - security: GHSA-m8wr-c96h-8r9f (MED) bound the cost of log filter expressions
+
+  - security: GHSA-mgr4-8mh8-frw7 (MED) restart actions using the current config binding
+
+  - security: GHSA-v863-wq24-xg2x (MED) reload the local JWT public key when the file changes
 
 
   Features
 
 
-  - feat(api): deprecate StartActionByGet* and warn on Diagnostics when called
+  - feat(config): warn on unknown onclick and dashboard type values
 
-  - feat(api): mark StartActionByGet and StartActionByGetAndWait as deprecated
+  - feat(docs): label upgrade notes with the release version when tagged
 
-  - feat(api): warn on Diagnostics when deprecated StartActionByGet* is called
+  - feat(security): track advisory progress with status tags
 
-  - feat(docker): add healthcheck
-
-
-  Bug fixes
-
-
-  - fix(api): demote EventStream disconnect log to debug
-
-  - fix(auth): address oauth review findings
-
-  - fix(auth): hide nav when login required
-
-  - fix(deps): align engines.node with stylelint 18's supported Node range
-
-  - fix(deps): update picocrank to 1.40.0
-
-  - fix(deps): update picocrank to 1.41.0 and move banners into AppShell
-
-  - fix(webhooks): log match and no-match outcomes
+  - feat(webhooks): add log correlation ID to webhook requests
 
   - …
 
 
-  Full release notes: https://github.com/OliveTin/OliveTin/releases/tag/3000.22.0
+  Full release notes: https://github.com/OliveTin/OliveTin/releases/tag/3000.23.0
 
 developer: James Read
 website: https://www.olivetin.app/
