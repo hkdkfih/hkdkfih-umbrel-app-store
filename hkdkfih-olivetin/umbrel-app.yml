@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: OliveTin
-version: "3000.23.0"
+version: "3000.24.0"
 tagline: Safe, simple buttons for your shell commands
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-olivetin/icon.png
 description: >-
@@ -31,39 +31,57 @@ description: >-
 
   Storage: 100 MB → 500 MB
 releaseNotes: >-
-  Security
-
-
-  - fix(release): release and list security: commits, and document their format
-
-  - security: GHSA-682r-vp23-j9gj (HIGH) bound the in-memory execution log history
-
-  - security: GHSA-9q82-wjpr-32jm (CRIT) require login for every API call when guests must log in
-
-  - security: GHSA-gjm6-x9mg-qxpj (MED) keep webhook shell restrictions across triggers
-
-  - security: GHSA-m8wr-c96h-8r9f (MED) bound the cost of log filter expressions
-
-  - security: GHSA-mgr4-8mh8-frw7 (MED) restart actions using the current config binding
-
-  - security: GHSA-v863-wq24-xg2x (MED) reload the local JWT public key when the file changes
-
-
   Features
 
 
-  - feat(config): warn on unknown onclick and dashboard type values
-
-  - feat(docs): label upgrade notes with the release version when tagged
-
-  - feat(security): track advisory progress with status tags
-
-  - feat(webhooks): add log correlation ID to webhook requests
-
-  - …
+  - feat(release): link GitHub releases and upgrade notes to each other
 
 
-  Full release notes: https://github.com/OliveTin/OliveTin/releases/tag/3000.23.0
+  Bug fixes
+
+
+  - fix(deps): update picocrank to 1.42.2, which gives the header login link an icon
+
+  - fix: show the header login link on narrow screens
+
+  - fix: update picocrank to 1.42.2 so the header login link shows on narrow screens
+
+
+  Others
+
+
+  - Next
+
+
+  Container images (from GitHub)
+
+
+  - docker pull ghcr.io/olivetin/olivetin:3000.24.0
+
+
+  Container images (on Docker Hub)
+
+
+  - docker pull docker.io/jamesread/olivetin:3000.24.0
+
+
+  Upgrade warnings, or breaking changes
+
+
+  - No such issues between the last release and this version.
+
+
+  Useful links
+
+
+  - Which download do I need?
+
+  - Ask for help and chat with others users in the Discord community
+
+  - Thanks for your interest in OliveTin!
+
+
+  Full release notes: https://github.com/OliveTin/OliveTin/releases/tag/3000.24.0
 
 developer: James Read
 website: https://www.olivetin.app/
