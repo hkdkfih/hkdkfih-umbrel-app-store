@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: Traccar
-version: "6.18.0"
+version: "6.18.1"
 tagline: Modern GPS tracking platform
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-traccar/icon.png
 description: >-
@@ -43,7 +43,7 @@ description: >-
 
   Note: Storage grows with devices and history
 releaseNotes: >-
-  Full release notes: https://github.com/traccar/traccar/releases/tag/v6.18.0
+  Full release notes: https://github.com/traccar/traccar/releases/tag/v6.18.1
 
 developer: Anton Tananaev
 website: https://www.traccar.org/
