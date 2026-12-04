@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.40"
+version: "13.43"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,28 +47,18 @@ releaseNotes: >-
   In short
 
 
-  - Native WeKan board imports preserve required list fields
+  - CAD and CNC attachments keep their original extensions when file
 
-  - and handle Notion and Planka synchronization metadata. Multiline
+  - detection identifies only plain text, XML or ZIP. Files such as flange.nc and
 
-  - board labels save correctly. OpenProject transfers preserve assignees and
-
-  - milestone dates and budgets. List Sync can write back compatible type
-
-  - changes and budget choices.
-
-  - Jira transfers retain description panels and API exports preserve inline
-
-  - formatting. List Sync can also read and update Jira start dates. The
-
-  - Univention App Center package starts with the shell-free WeKan image.
+  - flange.tap keep distinct names.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.40
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.43
 
 developer: WeKan Team
 website: https://wekan.fi/
