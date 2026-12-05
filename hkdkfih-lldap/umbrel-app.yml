@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: LLDAP
-version: "0.6.3"
+version: "0.6.4"
 tagline: Light LDAP server with a friendly web UI for your users and groups
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-lldap/icon.png
 description: >-
@@ -40,7 +40,55 @@ description: >-
   Memory: 64 MB → 128 MB
 
   Storage: 100 MB → 500 MB
-releaseNotes: ""
+releaseNotes: >-
+  - Security release, upgrading urgently is highly recommended.
+
+
+  Breaking
+
+
+  - New user and group attributes with the same name must have the same type
+
+  - . Existing conflicts are unchanged but new user/group creation is
+
+  - blocked while the conflict exists.
+
+
+  Added
+
+
+  - Configurable HTTP, LDAP and LDAPS connection handler threads via
+
+  - advanced.connection_handler_threads.
+
+
+  Changed
+
+
+  - HTTP and LDAP now bind to :: by default, supporting IPv6 and, where
+
+  - permitted by the OS, IPv4.
+
+  - LDAP equality filters on list attributes now return UnwillingToPerform.
+
+
+  Fixed
+
+
+  - LDAP user creation now saves custom attributes and validates attribute types,
+
+  - cardinality and duplicate fields.
+
+  - LDAP add and delete requests now handle mixed-case DNs.
+
+  - Unauthorized LDAP password modification requests no longer panic.
+
+  - User IDs containing spaces now work in web interface routes .
+
+  - …
+
+
+  Full release notes: https://github.com/lldap/lldap/releases/tag/v0.6.4
 
 developer: lldap
 website: https://github.com/lldap/lldap
