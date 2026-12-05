@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.43"
+version: "13.44"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,18 +47,18 @@ releaseNotes: >-
   In short
 
 
-  - CAD and CNC attachments keep their original extensions when file
+  - Opened cards show thumbnails for PDFs, Word documents, Excel
 
-  - detection identifies only plain text, XML or ZIP. Files such as flange.nc and
+  - sheets, PowerPoint slides and OpenDocument attachments. IFC building models
 
-  - flange.tap keep distinct names.
+  - keep their original extensions when WeKan detects their STEP file format.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.43
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.44
 
 developer: WeKan Team
 website: https://wekan.fi/
