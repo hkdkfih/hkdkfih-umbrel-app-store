@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: media
 name: MCSManager
-version: "10.22.1"
+version: "10.22.2"
 tagline: A web panel for running Minecraft and other game servers
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-mcsmanager/icon.png
 description: >-
@@ -50,32 +50,41 @@ description: >-
 
   Note: Storage grows with worlds and backups
 releaseNotes: >-
-  - Fixed a bug in the mod manager. Thanks to @Q3CC for reporting it.
-
-  - Added a generic console program option to app market templates for users to choose from later.
+  English
 
 
-  Required Daemon Version
+  - Upgrade panel and daemon together — most fixes are daemon-side. No config migration, no breaking API changes.
 
 
-  - > No update needed. Any 4.19.X version works.
+  New Features
 
 
-  更改
+  - Independent phone background image: separate setting in Appearance, applied at ≤992px, falls back to desktop when empty.
+
+  - Market dialog capped at 80vh with the card list scrolling inside the dialog.
 
 
-  - 修复模组管理器 BUG，感谢 @Q3CC 反馈。
-
-  - 应用市场模板新增一个通用控制台程序选项，方便后续用户选择。
+  Security Fixes
 
 
-  所需的 Daemon 版本
+  - Fixed DNS-rebinding SSRF in URL downloads by pinning the validated IP on every hop (thanks to Javier García Herrera).
+
+  - Fixed path traversal via unvalidated schedule task names on deletion (panel / daemon / common).
 
 
-  - > 无需更新，4.19.X 均可
+  Bug Fixes
 
 
-  Full release notes: https://github.com/MCSManager/MCSManager/releases/tag/v10.22.1
+  - Fixed Docker (AutoRemove) instances stuck as "running" and unable to start again after the container exited.
+
+  - Fixed unawaited Docker startup requests and startup-failure cleanup races leaving stale containers.
+
+  - Fixed mods in subdirectories reporting "file not found" and same-named files being operated on by mistake.
+
+  - …
+
+
+  Full release notes: https://github.com/MCSManager/MCSManager/releases/tag/v10.22.2
 
 developer: MCSManager
 website: https://mcsmanager.com/
