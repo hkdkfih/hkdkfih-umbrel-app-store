@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.44"
+version: "13.46"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,18 +47,22 @@ releaseNotes: >-
   In short
 
 
-  - Opened cards show thumbnails for PDFs, Word documents, Excel
+  - The card dependency REST API returns clearer validation
 
-  - sheets, PowerPoint slides and OpenDocument attachments. IFC building models
+  - errors for invalid requests. This release also updates application and
 
-  - keep their original extensions when WeKan detects their STEP file format.
+  - build dependencies, aligns the S3 client and upload SDK, removes a
+
+  - vulnerable copy of glob, and refreshes
+
+  - the QNAP installation instructions.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.44
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.46
 
 developer: WeKan Team
 website: https://wekan.fi/
