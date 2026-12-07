@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.46"
+version: "13.47"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,22 +47,28 @@ releaseNotes: >-
   In short
 
 
-  - The card dependency REST API returns clearer validation
+  - WeKan uses Meteor 3.6.2. The tracker compatibility APIs
 
-  - errors for invalid requests. This release also updates application and
+  - can edit cards with WeKan's revision checks in place. The card REST API
 
-  - build dependencies, aligns the S3 client and upload SDK, removes a
+  - returns HTTP 403 for protected custom-field edits, and personal API token
 
-  - vulnerable copy of glob, and refreshes
+  - labels are present in every catalog. Checklist text edits now have a
 
-  - the QNAP installation instructions.
+  - preview and can be undone through History. List role restrictions also
+
+  - apply to rule-driven card changes and comment edits and deletions.
+
+
+  Security
+
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.46
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.47
 
 developer: WeKan Team
 website: https://wekan.fi/
