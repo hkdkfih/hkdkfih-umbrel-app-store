@@ -7,6 +7,6 @@ services:
       APP_PORT: 8080
 
   server:
-    image: jgraph/drawio:32.8.0@sha256:c1f97fa58e3340b4ef6be808b64cbd112aa1e433fcf8e6c66f32606fbb4efcc0
+    image: jgraph/drawio:32.8.2@sha256:dfa207a30dfa4a2e664bc4571691c674324d97bd0c46edf7cbb7a151fa433076
     # stateless Tomcat server; diagrams are saved in the browser or downloaded
     restart: on-failure
