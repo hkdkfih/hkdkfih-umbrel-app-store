@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: Apprise API
-version: "2.2.0"
+version: "2.4.0"
 tagline: Send notifications to 100+ services from one API
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-apprise-api/icon.png
 description: >-
@@ -31,32 +31,34 @@ description: >-
 
   Storage: 200 MB → 500 MB
 releaseNotes: >-
-  - This release introduces Reminders :clock10: ! You can now set and forget your reminders. The mobile app being launched soon will also help support these scheduled reminders at the palm of your hand from anywhere.
+  - Apprise API v2.4.0 introduces several improvements to the web interface, including a new Privacy Mode, improvements to scheduled reminders, and general UI refinements. The calendar interface has also been upgraded to FullCalendar v7.1.5.
 
-  - Added Reminder/Task support to Apprise - Set it and Forget it! :slightly_smiling_face:
+  - This release complements Apprise v2.4.0, which introduces several new notification services and numerous reliability improvements.
 
-  - By Date
+  - Note: With the introduction of IPP and CUPS printer support in Apprise v2.4.0, the ipp:// and cups:// schemas are blocked by default in Apprise API as a precautionary measure.
 
-  - Date Range (recurring notifications)
 
-  - By Holiday too!
+  lady_beetle: Bugfixes
+
+
+  - Corrected reminder scheduling to start on the next full hour and accept plain form fields in
+
+  - General code cleanup and bugfixes in
 
 
   bulb: Features
 
 
-  - Updated to reflect new iOS/Apple Mobile support in
+  - Improved web interface and overall user experience in
 
-  - :fire: Reminders/Tasks Support Added /reminder/ in
+  - Added Privacy Mode to the web interface in
 
-  - Refresh reminder buttons and update libraries in
+  - scheduler rests in a small process when nothing is scheduled
 
-  - Add an auto theme that follows the system light or dark setting in
-
-  - Allow APPRISE_ASSET_* variables to set any Apprise asset option in
+  - …
 
 
-  Full release notes: https://github.com/caronc/apprise-api/releases/tag/v2.2.0
+  Full release notes: https://github.com/caronc/apprise-api/releases/tag/v2.4.0
 
 developer: Chris Caron
 website: https://github.com/caronc/apprise-api
