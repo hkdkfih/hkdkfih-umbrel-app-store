@@ -11,7 +11,7 @@ folderAccess:
         targetPath: /nvr
 category: automation
 name: Scrypted
-version: "0.147.0"
+version: "0.150.0"
 tagline: Bring any camera to HomeKit, Google Home and Alexa
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-scrypted/icon.png
 description: >-
@@ -49,7 +49,8 @@ description: >-
   Storage: 5 GB → 20 GB
 
   Note: NVR recordings need a separate large drive
-releaseNotes: ""
+releaseNotes: >-
+  Full release notes: https://github.com/koush/scrypted/releases/tag/v0.150.0
 
 developer: Koushik Dutta
 website: https://www.scrypted.app/
