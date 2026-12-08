@@ -18,7 +18,7 @@ folderAccess:
         readOnly: true
 category: media
 name: Komga
-version: "1.30.2"
+version: "1.30.3"
 tagline: A media server for your comics, mangas, BDs and ebooks
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-komga/icon.png
 description: >-
@@ -57,35 +57,51 @@ releaseNotes: >-
   🐛 Fixes
 
 
-  - api
+  - nextui
 
-  - honor properties in server.servlet.session.cookie , closes
+  - too long long press would hide bottom sheet
 
-  - komga
+  - use default browsing context if unset
 
-  - bind spring session transaction manager to the correct datasource , closes
+  - display card menu for non-admin users
 
-  - make ICU collators thread safe , closes
+  - proper queryCache cleanup on logout
+
+  - hide activity icon for non-admin
+
+  - progress bar styling
+
+  - unscoped
+
+  - properly release lucene resources , closes
 
 
   🛠  Build
 
 
-  - fix syntax
+  - conveyor
 
-  - cleanup obsolete release artifacts
+  - force specific jdk 25 version
+
+  - use jdk 25
+
+  - webui
+
+  - update Browserslist db
 
 
   🌐 Translation
 
 
-  - nextui
+  - komga-tray
 
-  - translated using Weblate (Chinese (Simplified Han script))
+  - translated using Weblate (Slovak)
+
+  - translated using Weblate (Swedish)
 
   - translated using Weblate (Croatian)
 
-  - webui
+  - translated using Weblate (Spanish)
 
 
   ⚙️ Dependencies
@@ -96,10 +112,10 @@ releaseNotes: >-
 
   - We'd like to thank the following people for their contributions:
 
-  - Automatic translation add-on, Felix_SANA, Gauthier, Gauthier Roebroeck, Milo Ivir
+  - 1024mb, Gauthier, Gauthier Roebroeck, Jonatan Nyberg, Milo Ivir, bittin1ddc447d824349b2, fantastron27
 
 
-  Full release notes: https://github.com/gotson/komga/releases/tag/1.30.2
+  Full release notes: https://github.com/gotson/komga/releases/tag/1.30.3
 
 developer: Gauthier Roebroeck
 website: https://komga.org/
