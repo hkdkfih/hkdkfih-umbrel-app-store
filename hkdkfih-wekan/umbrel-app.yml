@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.47"
+version: "13.50"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,28 +47,32 @@ releaseNotes: >-
   In short
 
 
-  - WeKan uses Meteor 3.6.2. The tracker compatibility APIs
+  - Jira Data Center preserves description quote markers, and
 
-  - can edit cards with WeKan's revision checks in place. The card REST API
+  - Jira Cloud retains lists and code in table cells. Jira List Sync covers
 
-  - returns HTTP 403 for protected custom-field edits, and personal API token
+  - Environment, issue type, assignee and reporter. OpenProject preserves
 
-  - labels are present in every catalog. Checklist text edits now have a
+  - mapped text in durable List Sync, confirmed resource allocation in transfers,
 
-  - preview and can be undone through History. List role restrictions also
+  - and phase and people assignments in JSON transfers and two-way Sync.
 
-  - apply to rule-driven card changes and comment edits and deletions.
+  - Basecamp projects can supply cards and to-dos to a WeKan list.
 
+  - Nextcloud Deck, Kanboard and Teamwork can be imported and synced
 
-  Security
+  - from their APIs. Kanboard Sync writes back task text, and Teamwork Sync mirrors
 
+  - subtasks and writes back titles and completion. PDF previews in Chrome
+
+  - show the selected attachment when navigating or reopening the viewer.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.47
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.50
 
 developer: WeKan Team
 website: https://wekan.fi/
