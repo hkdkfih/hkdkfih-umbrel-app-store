@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_WHITELIST: "/web/client/pubshares/*,/api/v2/shares/*,/static/*"
 
   server:
-    image: drakkan/sftpgo:v2.7.6@sha256:1edd28d80de2a008863fbfc58c8ff7db47b1b410bae48d4e6076192337809b11
+    image: drakkan/sftpgo:v2.8.0@sha256:0696fa76dce518256ab2defbe64be3a2cc8ec3c64e419069ba35a877cc3f236a
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m

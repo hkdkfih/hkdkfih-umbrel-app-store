@@ -11,7 +11,7 @@ folderAccess:
         targetPath: /srv/sftpgo/storage
 category: files
 name: SFTPGo
-version: "2.7.6"
+version: "2.8.0"
 tagline: A full-featured SFTP, WebDAV and web file server
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-sftpgo/icon.png
 description: >-
@@ -53,7 +53,26 @@ description: >-
   Storage: 1 GB → 50 GB
 
   Note: Storage grows with the files your users upload
-releaseNotes: ""
+releaseNotes: >-
+  New Features
+
+
+  - Virtual folders: sub-path mounts. A folder can be mounted starting from one of its sub-directories, so a single folder can expose a different directory to each user or group.
+
+  - SFTPD: support for ML-DSA host and user keys.
+
+  - Cloud storage: conditional writes, copies and removals on S3, Azure Blob and Google Cloud Storage, where supported by the provider. S3 multipart downloads no longer use the S3 Manager.
+
+  - Local storage: all filesystem access is confined with os.Root, so path resolution is enforced by the operating system.
+
+  - Atomic uploads: an upload that replaces an existing file is written to a new temporary file, and the existing file stays available, unchanged, until the upload completes.
+
+  - FTPD: passive port multiplexing and support for a single passive port.
+
+  - …
+
+
+  Full release notes: https://github.com/drakkan/sftpgo/releases/tag/v2.8.0
 
 developer: Nicola Murino
 website: https://sftpgo.com/
