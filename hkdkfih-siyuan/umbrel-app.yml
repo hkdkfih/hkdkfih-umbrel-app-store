@@ -10,7 +10,7 @@ environment:
     note: IANA time zone used for daily notes and timestamps, such as Europe/London or America/New_York.
 category: files
 name: SiYuan
-version: "3.8.12"
+version: "3.9.0"
 tagline: A privacy-first, self-hosted personal knowledge base
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-siyuan/icon.png
 description: >-
@@ -50,36 +50,24 @@ releaseNotes: >-
   Upgrade notice
 
 
-  - Plugins that rely on the desktop main menu’s previous identifier, barWorkspace, should use barMainMenu for the button ID and menu events. Details
+  - Existing flashcards migrate automatically to the new format, preserving review progress and history. If you sync flashcards across devices, upgrade every device you use to review them to v3.9.0 or later before resuming reviews. Migration details
 
 
   Overview
 
 
-  - This release adds manual ordering for sibling tags and sorting by most recent addition in the tag panel. Mobile image preview gestures and controls are improved, and asset files can now be shared from mobile.
-
-  - The desktop Markdown editor supports relative document links, and database cell editors are better aligned. This release also adds a Vietnamese interface and a built-in Russian user guide, and introduces the official SiYuan connector for WorkBuddy.
-
   - Watch the release overview: YouTube
 
 
-  Changelogs
+  Flashcards
 
 
-  - Below are the detailed changes in this version.
-
-
-  Enhancement
-
-
-  - Support manual sorting of sibling tags in the tag panel
-
-  - Support sorting the tag panel by most recent addition
+  - A single source can generate several cards, each with its own review schedule. Create grouped cloze, forward, and reverse flashcards, and organize them with tags, color flags, and suspension. Cards that belong to several decks share one review schedule, and scheduling presets let you set different review limits. The statistics view shows review progress and upcoming reviews.
 
   - …
 
 
-  Full release notes: https://github.com/siyuan-note/siyuan/releases/tag/v3.8.12
+  Full release notes: https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0
 
 developer: SiYuan
 website: https://b3log.org/siyuan/en/
