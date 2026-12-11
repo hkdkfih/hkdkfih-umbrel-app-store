@@ -10,7 +10,7 @@ environment:
     note: Set to false to subscribe to feeds on your local network, such as RSSHub running on this Umbrel.
 category: social
 name: CommaFeed
-version: "7.6.2"
+version: "7.7.1"
 tagline: A Google Reader inspired self-hosted RSS reader
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-commafeed/icon.png
 description: >-
@@ -51,10 +51,16 @@ description: >-
 
   Note: Storage grows with the number of feeds and how long entries are kept
 releaseNotes: >-
-  - Fix logout for OIDC providers without a logout endpoint
+  - Fix the database migration failing on MySQL/MariaDB when tables use the MyISAM storage engine. All tables are now
+
+  - converted to InnoDB and utf8mb4 on MySQL/MariaDB, which may take a while on large databases
+
+  - If CommaFeed 7.7.0 failed to start with a foreign key error, run DROP TABLE FEEDFAVICONS; on your database
+
+  - before starting 7.7.1
 
 
-  Full release notes: https://github.com/Athou/commafeed/releases/tag/7.6.2
+  Full release notes: https://github.com/Athou/commafeed/releases/tag/7.7.1
 
 developer: Athou
 website: https://www.commafeed.com/
