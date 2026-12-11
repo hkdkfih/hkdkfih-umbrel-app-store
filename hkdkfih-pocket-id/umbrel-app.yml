@@ -12,7 +12,7 @@ environment:
       work on this address. Change it if you use a Tailscale or reverse-proxy domain.
 category: networking
 name: Pocket ID
-version: "2.19.3"
+version: "3.0.0"
 tagline: Passkey sign-in for all your self-hosted apps
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-pocket-id/icon.png
 description: >-
@@ -59,26 +59,26 @@ description: >-
 
   Note: Needs HTTPS with a trusted certificate for passkeys
 releaseNotes: >-
-  - > [!NOTE]
+  - Pocket ID v3 is here, and it's a big one. Almost every screen got redesigned, and Pocket ID learned a bunch of things it couldn't do before.
 
-  - > This is only a patch release. Get ready for Pocket ID v3 with a completely redesigned UI. You can share your feedback about the new UI in this discussion.
+  - For the full tour, read the blog post: What's new in Pocket ID v3.
 
-  - > If you are using automated updates make sure that you don't use the latest image tag, pin it to a major version instead e.g v2. This prevents you from potentially updating to a version that has breaking changes.
-
-
-  Bug Fixes
+  - This is a major release, so some things work differently now. Please read the breaking changes below before you upgrade – or better yet, follow the upgrade guide, which shows only the changes that affect your setup.
 
 
-  - require a JSON body to approve a device authorization (d6a0563)
+  ⚠️ Before you upgrade
 
 
-  Other
+  - This is a major release, and some things work differently now. The upgrade guide asks a few questions about your setup and shows only the changes that affect you, so please read it before you upgrade.
+
+  - The short version:
+
+  - latest is v3 now. If you pull latest, or an auto-updater follows it, your next update is this upgrade – backup or not. Pin Pocket ID to a major version like v2 or v3.
+
+  - …
 
 
-  - update vulnerable dependencies (3a82995)
-
-
-  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v2.19.3
+  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v3.0.0
 
 developer: Pocket ID
 website: https://pocket-id.org/
