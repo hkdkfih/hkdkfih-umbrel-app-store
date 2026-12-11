@@ -18,7 +18,7 @@ folderAccess:
         targetPath: /repos
 category: files
 name: Backrest
-version: "1.15.0"
+version: "1.15.1"
 tagline: A web UI and orchestrator for restic backups
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-backrest/icon.png
 description: >-
@@ -54,17 +54,27 @@ description: >-
 
   Note: Plus space for local backup repositories
 releaseNotes: >-
+  1.15.1 (2026-12-11)
+
+
+  - Patch release fixing a startup crash introduced in v1.15.0 when a repository has backup history, no prior completed prune/check/forget run, and uses a cron schedule with CLOCK_LAST_RUN_TIME (the WebUI default for prunePolicy / checkPolicy).
+
+
+  Bug Fixes
+
+
+  - schedule: handle zero lastRan with CLOCK_LAST_RUN_TIME and cron
+
+
   1.15.0 (2026-12-09)
 
 
   - Excited to release *v1.15.0* which is a large revision bundling the recent restic *v0.20.0* release, a number of new Backrest quality of life features, and of course a spread of bug fixes and reliability improvements.
 
-  - The headline features I want to highlight are: signed & notarized macOS builds including an macOS menu bar app (.app.zip extension) as well as signed binaries available for download or through homebrew, native Docker container backup plans, declarative external configuration for users managing backrest installs on multiple systems (working on official nix packaging), and experimental support for rustic. All of this along side dozens of reliability improvements and bug fixes.
-
   - …
 
 
-  Full release notes: https://github.com/garethgeorge/backrest/releases/tag/v1.15.0
+  Full release notes: https://github.com/garethgeorge/backrest/releases/tag/v1.15.1
 
 developer: Gareth George
 website: https://garethgeorge.github.io/backrest/
