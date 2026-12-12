@@ -7,7 +7,7 @@ services:
       APP_PORT: 8080
 
   web:
-    image: ghcr.io/wekan/wekan:v13.52@sha256:a0a14c3644483bee8efd6b213a89880557ab7f462c490200296976ca960eb9da
+    image: ghcr.io/wekan/wekan:v13.54@sha256:03a756dd094454e2fb32d5757bf9366250886cb0c69f3678c947227a77e16132
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m

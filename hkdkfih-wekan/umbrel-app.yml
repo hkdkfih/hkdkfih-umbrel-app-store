@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.52"
+version: "13.54"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,36 +47,22 @@ releaseNotes: >-
   In short
 
 
-  - SAML login redemption is bound to the initiating browser, and
+  - Import and sync YouTrack projects, Zenkit collections and
 
-  - comment reactions follow per-list permissions. API documentation builds
+  - Focalboard boards directly through their APIs. Jira Cloud description edits
 
-  - handle nested Jira schemas. Jira imports preserve workflow metadata and
+  - preserve embedded links, and OpenProject Sync preserves more source fields and
 
-  - use supplied audit, Data Lake and board configuration records to reconstruct
+  - concurrent edits. Platform release jobs report missing artifacts and retry
 
-  - sprint history. Basecamp import and List Sync carry more card and to-do data,
-
-  - while OpenProject transfers preserve more planning and custom field data.
-
-  - Telegram and Discord ZIP uploads work, checklist add controls are visible on
-
-  - dark cards, and admins can opt in to card assignments through write-scoped
-
-  - personal API tokens. Windows launcher and release recovery checks were also
-
-  - updated.
-
-
-  Security
-
+  - bundle downloads. Continuous backup tests handle watcher startup failures.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.52
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.54
 
 developer: WeKan Team
 website: https://wekan.fi/
