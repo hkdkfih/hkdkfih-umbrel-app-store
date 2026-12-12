@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: Kener
-version: "4.2.2"
+version: "4.2.3"
 tagline: A stunning, modern status page for your services
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-kener/icon.png
 description: >-
@@ -43,10 +43,10 @@ description: >-
 
   Note: Storage grows with monitor history
 releaseNotes: >-
-  - fix(events): keep events that affect only hidden monitors off the public site
+  - fix: tighten session cookie, subscriber code, dot badge color and $NAME checks
 
 
-  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.2.2
+  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.2.3
 
 developer: Raj Nandan Sharma
 website: https://kener.ing/
