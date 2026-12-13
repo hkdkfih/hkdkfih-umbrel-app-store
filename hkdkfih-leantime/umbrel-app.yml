@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Leantime
-version: "3.17.0"
+version: "3.18.0"
 tagline: Project management for the rest of us
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-leantime/icon.png
 description: >-
@@ -31,40 +31,24 @@ description: >-
 
   Storage: 2 GB → 10 GB
 releaseNotes: >-
-  Version: 3.17.0
+  Version: 3.18.0
 
 
-  Morning summaries and reminders
+  Import from Jira and spreadsheets, without the clean-up
 
 
-  - Leantime now looks ahead.
+  - Bringing work into Leantime is now a guided, forgiving flow.
 
-  - Morning summary: at most one a day, at each person's chosen time (08:00 by default, in their timezone). It covers:
+  - Jira: Cloud and Data Center exports import without hand-editing, with priorities and types translated and no duplicates, and the whole import can run through MCP (#4146, #4236).
 
-  - their to-dos that are due
+  - Spreadsheets and CSVs: Leantime reads the files people actually have - Excel, semicolon separators, varied encodings and repeated headings - and CSV imports no longer rewrite every to-do on each row (#4141, #4136).
 
-  - milestones a week and a day ahead
-
-  - project end dates, for the project's managers
-
-  - Where it arrives: in the inbox, and by email and push for people who kept those on.
-
-  - Nothing coming up, nothing sent. Overdue work is one quiet line, never a nag.
-
-  - "Remind me" on each to-do: choose how often it reminds you (default, more, less or off) from the to-do's ⋮ menu, the open to-do, or the new Coming up panel, or set your own default.
-
-  - Turning it off: admins can switch reminders off for the whole workspace. It runs on the scheduler, so it needs the cron to be running
-
-
-  CalDAV that works both ways
-
-
-  - This release bundles CalDAV 1.1.0 (Leantime/plugins#168).
+  - A clearer path: every step shows where each value comes from, the check step asks one question at a time and then previews how the import will look, and you can fix several rows at once (#4196, #4144, #4231).
 
   - …
 
 
-  Full release notes: https://github.com/Leantime/leantime/releases/tag/v3.17.0
+  Full release notes: https://github.com/Leantime/leantime/releases/tag/v3.18.0
 
 developer: Leantime
 website: https://leantime.io/
