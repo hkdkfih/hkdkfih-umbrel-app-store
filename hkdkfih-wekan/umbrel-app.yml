@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.54"
+version: "13.56"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,22 +47,16 @@ releaseNotes: >-
   In short
 
 
-  - Import and sync YouTrack projects, Zenkit collections and
+  - Bun release bundles take less space to download and install.
 
-  - Focalboard boards directly through their APIs. Jira Cloud description edits
-
-  - preserve embedded links, and OpenProject Sync preserves more source fields and
-
-  - concurrent edits. Platform release jobs report missing artifacts and retry
-
-  - bundle downloads. Continuous backup tests handle watcher startup failures.
+  - The release checks exercise browser loading and board operations after trimming.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.54
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.56
 
 developer: WeKan Team
 website: https://wekan.fi/
