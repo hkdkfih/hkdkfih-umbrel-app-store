@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: developer
 name: Mailpit
-version: "1.35.0"
+version: "1.35.1"
 tagline: Catch and inspect emails sent by your apps
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-mailpit/icon.png
 description: >-
@@ -44,47 +44,47 @@ description: >-
 
   Note: Storage grows with the number and size of messages kept (500 by default)
 releaseNotes: >-
-  Feature
+  Security
 
 
-  - Add Markdown export to HTML Check tab
-
-  - Record TLS and authentication in the Received header
-
-
-  Chore
-
-
-  - Prune messages in batches of 250 per transaction
-
-  - Update Go dependencies
-
-  - Update node dependencies
-
-  - Update Github Actions dependencies
+  - Limit the size of rewritten proxied stylesheets
 
 
   Fix
 
 
-  - Resume WebSocket search refreshes after a failed request
+  - Limit the styles which merging CSS adds to the elements in HTML checks
 
-  - Refuse form submissions to the API and from the rendered email HTML
+  - Limit how deeply message parts are nested and what linking inline images adds
 
-  - Refuse a second MAIL while an SMTP transaction is open
+  - Refuse searches with terms which cannot be understood
 
-  - Correct sidebar tag matching
+  - Limit how many plus-address tags of a message are looked at
 
-  - Do not send TLS session tickets to SMTP clients by default, as Microsoft's outbound mail servers abort the handshake and deliver without TLS. Use --smtp-tls-session-tickets to re-enable
+  - Quote the envelope sender of relayed and forwarded messages
+
+  - Do not keep a second copy of each message while it waits to be stored
+
+  - Only end message data with .
+
+  - Make the temporary database readable only by its user
+
+  - Limit SMTP connections from one address to 100
+
+  - Limit POP3 connections from one address to 100
+
+  - Forget a login made before STARTTLS
+
+  - Only offer PLAIN and LOGIN SMTP authentication inside TLS
+
+  - Do not log SMTP login credentials in verbose mode
+
+  - Do not hold up proxy requests while parsing message HTML for assets
+
+  - …
 
 
-  Test
-
-
-  - Check that TLS session tickets are disabled by default
-
-
-  Full release notes: https://github.com/axllent/mailpit/releases/tag/v1.35.0
+  Full release notes: https://github.com/axllent/mailpit/releases/tag/v1.35.1
 
 developer: Ralph Slooten
 website: https://mailpit.axllent.org/
