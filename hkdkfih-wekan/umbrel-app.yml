@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.56"
+version: "13.57"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,16 +47,30 @@ releaseNotes: >-
   In short
 
 
-  - Bun release bundles take less space to download and install.
+  - The Jira Cloud description check verifies block link cards
 
-  - The release checks exercise browser loading and board operations after trimming.
+  - inside expandable sections while checking that existing media and managed
+
+  - links survive the same edit. The v13.55 hosted builds also confirmed the
+
+  - AppImage and LoongArch build fixes. WeKan ZIP imports now recover uniquely
+
+  - named attachments from older exports. Jira imports reconnect attachments
+
+  - whose names use different Unicode forms, and Board Sync supports Tasks.org
+
+  - CalDAV collections. OpenProject imports preserve work package cost totals
+
+  - and meeting agenda records. Node and Bun release bundles receive the
+
+  - MongoDB driver, WebSocket driver, and CSS parser security updates.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.56
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.57
 
 developer: WeKan Team
 website: https://wekan.fi/
