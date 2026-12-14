@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_WHITELIST: "/jsonrpc.php,/feed/*,/ical/*"
 
   web:
-    image: kanboard/kanboard:v1.2.58@sha256:51a912ecd3b6df0cca2cfb521edb2cb92462c59fff427a4938465178b1f54d19
+    image: kanboard/kanboard:v1.2.59@sha256:1918aaf0ef25336b952ac3278298156aee4c82653a3f39570e134aff601c1d48
     # container runs as root (upstream default); nginx and php-fpm serve as the nginx user
     restart: on-failure
     stop_grace_period: 1m

@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Kanboard
-version: "1.2.58"
+version: "1.2.59"
 tagline: Project management focused on the Kanban methodology
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-kanboard/icon.png
 description: >-
@@ -44,29 +44,25 @@ description: >-
 
   Note: Storage grows with task attachments
 releaseNotes: >-
+  Upgrade notes
+
+
+  - LDAP and reverse-proxy users are no longer linked to a local account only because the usernames match. If a remote user should keep using an existing local account, an administrator must mark that account as a remote user. Otherwise the login is refused and logged.
+
+  - User invitation links now expire after 7 days. Invitations pending at upgrade time stop working and must be sent again.
+
+  - The MySQL and PostgreSQL SQL dumps no longer contain fixed API and webhook tokens. Missing tokens are generated automatically, and instances still using the previously published values get new tokens during the upgrade.
+
+
   Security fixes
 
 
-  - Strengthen SSRF protection for webhooks and web link previews:
-
-  - Connect to the IP address that passed validation, so a DNS change between the check and the request (DNS rebinding) can no longer reach a private network.
-
-  - Block more non-public address ranges, such as carrier-grade NAT, benchmarking, and documentation networks.
-
-  - The WEBHOOK_ALLOW_PRIVATE_NETWORKS and EXTERNAL_LINK_ALLOW_PRIVATE_NETWORKS options still turn off these checks.
-
-  - Reject empty LDAP passwords. Active Directory accepts them as unauthenticated binds, which allowed LDAP users without two-factor authentication to be logged in through the API without a password.
-
-  - Apply brute-force protection to two-factor authentication codes:
-
-  - Invalid codes count toward account lockout.
-
-  - The failed login counter is reset only after a valid code is entered.
+  - Stop linking LDAP and reverse-proxy users to local accounts by username. This also applies to LDAP users added from the project permissions page.
 
   - …
 
 
-  Full release notes: https://github.com/kanboard/kanboard/releases/tag/v1.2.58
+  Full release notes: https://github.com/kanboard/kanboard/releases/tag/v1.2.59
 
 developer: Frédéric Guillot
 website: https://kanboard.org/
