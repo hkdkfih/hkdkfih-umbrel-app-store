@@ -12,7 +12,7 @@ environment:
       work on this address. Change it if you use a Tailscale or reverse-proxy domain.
 category: networking
 name: Pocket ID
-version: "3.0.0"
+version: "3.1.0"
 tagline: Passkey sign-in for all your self-hosted apps
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-pocket-id/icon.png
 description: >-
@@ -59,26 +59,44 @@ description: >-
 
   Note: Needs HTTPS with a trusted certificate for passkeys
 releaseNotes: >-
-  - Pocket ID v3 is here, and it's a big one. Almost every screen got redesigned, and Pocket ID learned a bunch of things it couldn't do before.
+  - > [!WARNING]
 
-  - For the full tour, read the blog post: What's new in Pocket ID v3.
-
-  - This is a major release, so some things work differently now. Please read the breaking changes below before you upgrade – or better yet, follow the upgrade guide, which shows only the changes that affect your setup.
+  - > Coming from v2? v3 has some breaking changes, please follow the migration guide.
 
 
-  ⚠️ Before you upgrade
+  Features
 
 
-  - This is a major release, and some things work differently now. The upgrade guide asks a few questions about your setup and shows only the changes that affect you, so please read it before you upgrade.
+  - let people dismiss the backup passkey reminder and environment notices (96497d2)
 
-  - The short version:
+  - fold several banners into one line that opens into the list (77378d3)
 
-  - latest is v3 now. If you pull latest, or an auto-updater follows it, your next update is this upgrade – backup or not. Pin Pocket ID to a major version like v2 or v3.
+  - set application images from a URL (06e9693)
+
+  - make the pinned apps and launch URL hints on My apps dismissible (c2e871e)
+
+  - add a client_groups scope and claim source for the groups a client allows (69a3775)
+
+  - set application images and the title font from files with environment variables (e871973)
+
+  - add passkey-endpoints JSON (#1950)
+
+
+  Bug Fixes
+
+
+  - explain that an unpacked upgrade tool must be the original .gz file (5f5beca)
+
+  - scale small tile corners with the corner radius setting (bf2237d)
+
+  - give upgrade tool errors a hint that matches the failure (9ed63af)
+
+  - show clients that only have a dark logo on My apps (3885cd8)
 
   - …
 
 
-  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v3.0.0
+  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v3.1.0
 
 developer: Pocket ID
 website: https://pocket-id.org/
