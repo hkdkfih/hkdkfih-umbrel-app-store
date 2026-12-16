@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.57"
+version: "13.59"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,30 +47,26 @@ releaseNotes: >-
   In short
 
 
-  - The Jira Cloud description check verifies block link cards
+  - The Unix bundle launcher now shuts down WeKan and its
 
-  - inside expandable sections while checking that existing media and managed
+  - bundled FerretDB when it receives a stop signal. List permissions now
 
-  - links survive the same edit. The v13.55 hosted builds also confirmed the
+  - apply when moving entire lists and swimlanes in a selection. WeKan also
 
-  - AppImage and LoongArch build fixes. WeKan ZIP imports now recover uniquely
+  - checks Cloud Panel customer identities, OIDC invitations and
 
-  - named attachments from older exports. Jira imports reconnect attachments
+  - Shop order destinations before granting access.
 
-  - whose names use different Unicode forms, and Board Sync supports Tasks.org
 
-  - CalDAV collections. OpenProject imports preserve work package cost totals
+  Security
 
-  - and meeting agenda records. Node and Bun release bundles receive the
-
-  - MongoDB driver, WebSocket driver, and CSS parser security updates.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.57
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.59
 
 developer: WeKan Team
 website: https://wekan.fi/
