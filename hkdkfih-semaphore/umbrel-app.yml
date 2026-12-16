@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: developer
 name: Semaphore UI
-version: "2.20.25"
+version: "2.20.26"
 tagline: A modern web UI for Ansible, Terraform, OpenTofu and scripts
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-semaphore/icon.png
 description: >-
@@ -46,23 +46,13 @@ description: >-
 
   Note: CPU and memory scale with the tasks you run in parallel
 releaseNotes: >-
-  Upgrading file inventories
+  Bug fixes
 
 
-  - File inventory paths must be relative to the selected repository. If you leave the repository field empty, Semaphore uses the task template’s repository. Tasks using a saved absolute path or a path that points outside the repository will fail until you update the inventory.
-
-  - For example, if your inventory points to /srv/inventories/production.yml, create a local repository for /srv/inventories, select it in the inventory form, and enter production.yml as the file path. If you have configured dirs.repos, the local repository must be within that directory. The inventory form now explains how to correct invalid paths before you save.
+  - Fixed a logic error in user updates where editing an already-Pro user could incorrectly re-trigger the Pro seat check, instead of applying it only when a user is newly promoted to Pro.
 
 
-  Other changes
-
-
-  - Telegram alerts now link directly from the task ID when web_host provides an absolute HTTP or HTTPS URL. Otherwise, the ID appears as plain text. Empty version and description fields are omitted.
-
-  - …
-
-
-  Full release notes: https://github.com/semaphoreui/semaphore/releases/tag/v2.20.25
+  Full release notes: https://github.com/semaphoreui/semaphore/releases/tag/v2.20.26
 
 developer: Semaphore UI
 website: https://semaphoreui.com/
