@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: developer
 name: Semaphore UI
-version: "2.20.23"
+version: "2.20.25"
 tagline: A modern web UI for Ansible, Terraform, OpenTofu and scripts
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-semaphore/icon.png
 description: >-
@@ -46,42 +46,23 @@ description: >-
 
   Note: CPU and memory scale with the tasks you run in parallel
 releaseNotes: >-
-  - Semaphore UI one-click deployment on Cloudzy
+  Upgrading file inventories
 
-  - Persist per-user language selection in user options with @Copilot in
 
-  - fix/delete user error
+  - File inventory paths must be relative to the selected repository. If you leave the repository field empty, Semaphore uses the task template’s repository. Tasks using a saved absolute path or a path that points outside the repository will fail until you update the inventory.
 
-  - fix(ui): prevent Enter in CLI args dialog from submitting parent form
+  - For example, if your inventory points to /srv/inventories/production.yml, create a local repository for /srv/inventories, select it in the inventory form, and enter production.yml as the file path. If you have configured dirs.repos, the local repository must be within that directory. The inventory form now explains how to correct invalid paths before you save.
 
-  - fix: add missing env tag for SEMAPHORE_RUNNER_EXECUTOR
 
-  - Sem 212 git clone retry
+  Other changes
 
-  - fix(config): add backward-compatible top-level secrets_path fallback
 
-  - fix(tasks): preserve output from short shell commands
-
-  - feat(TaskDetails, TaskLogView): link to schedule or integration details and handle deleted origins
-
-  - feat(git): parallelize submodule fetches with git --jobs flag
-
-  - feat(tasks): support and test Ansible forks concurrency
-
-  - fix/jwt for docker executor
-
-  - feat(runner): add check interval configuration for job polling
-
-  - refactor(api): function parseInt returns bool instead of error
-
-  - Feat: add delay node
-
-  - fix(web): remove trailing spaces that break the build
+  - Telegram alerts now link directly from the task ID when web_host provides an absolute HTTP or HTTPS URL. Otherwise, the ID appears as plain text. Empty version and description fields are omitted.
 
   - …
 
 
-  Full release notes: https://github.com/semaphoreui/semaphore/releases/tag/v2.20.23
+  Full release notes: https://github.com/semaphoreui/semaphore/releases/tag/v2.20.25
 
 developer: Semaphore UI
 website: https://semaphoreui.com/
