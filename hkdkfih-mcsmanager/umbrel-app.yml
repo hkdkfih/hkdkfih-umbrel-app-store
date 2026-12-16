@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: media
 name: MCSManager
-version: "10.22.2"
+version: "10.22.3"
 tagline: A web panel for running Minecraft and other game servers
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-mcsmanager/icon.png
 description: >-
@@ -50,41 +50,35 @@ description: >-
 
   Note: Storage grows with worlds and backups
 releaseNotes: >-
-  English
+  Fixes
 
 
-  - Upgrade panel and daemon together — most fixes are daemon-side. No config migration, no breaking API changes.
+  - Simplify the Update button tooltip: display only the target version number, without embedding Release Notes.
+
+  - Render Release Notes as Markdown inside the update confirmation dialog and sanitize them using a sanitize-html allowlist.
+
+  - Improve Release Notes formatting and scrolling: long content scrolls within a fixed area; the dialog is centered and adapts its height to the viewport.
+
+  - Fix the issue where the dialog's OK / Cancel buttons are pushed outside the visible viewport on short screens.
+
+  - Fix the issue with the default Node startup environment for the App on Windows.
 
 
-  New Features
+  修复
 
 
-  - Independent phone background image: separate setting in Appearance, applied at ≤992px, falls back to desktop when empty.
+  - 精简更新按钮 Tooltip：只显示目标版本号，不再内嵌 Release Notes。
 
-  - Market dialog capped at 80vh with the card list scrolling inside the dialog.
+  - 更新确认弹窗内用 Markdown 渲染 Release Notes，并用 sanitize-html 白名单过滤。
 
+  - 优化 Release Notes 排版与滚动，内容多时在固定区域滚动；弹窗居中、高度随视口自适应。
 
-  Security Fixes
+  - 修复矮屏下弹窗“确定/取消”按钮被挤出可视区域的问题。
 
-
-  - Fixed DNS-rebinding SSRF in URL downloads by pinning the validated IP on every hop (thanks to Javier García Herrera).
-
-  - Fixed path traversal via unvalidated schedule task names on deletion (panel / daemon / common).
+  - 更新 Windows 下 App 默认 Node 启动环境错误问题
 
 
-  Bug Fixes
-
-
-  - Fixed Docker (AutoRemove) instances stuck as "running" and unable to start again after the container exited.
-
-  - Fixed unawaited Docker startup requests and startup-failure cleanup races leaving stale containers.
-
-  - Fixed mods in subdirectories reporting "file not found" and same-named files being operated on by mistake.
-
-  - …
-
-
-  Full release notes: https://github.com/MCSManager/MCSManager/releases/tag/v10.22.2
+  Full release notes: https://github.com/MCSManager/MCSManager/releases/tag/v10.22.3
 
 developer: MCSManager
 website: https://mcsmanager.com/
