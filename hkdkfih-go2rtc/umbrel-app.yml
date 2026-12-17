@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: go2rtc
-version: "1.10.0"
+version: "1.11.0"
 tagline: Ultimate camera streaming application
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-go2rtc/icon.png
 description: >-
@@ -36,30 +36,28 @@ description: >-
 
   Note: Transcoding with FFmpeg needs more CPU or a GPU
 releaseNotes: >-
-  - _A huge release with lots of bug fixes. Of course, the AI helped me figure it out. But every single line of code was personally reviewed and finalized by me. Everything is written exactly as I would have written it myself (except tests)._
+  - The release turned out to be so big that I had to write a detailed blog post about the new features: v1.11.0 — A second wind.
 
-  - The set of release binaries has changed slightly and expanded. Linux and Windows versions have been kept for backward compatibility. For Linux, Mac (darwin) and FreeBSD - tar.gz archives are now available, which are more native.
+  - FFmpeg now uses NUT over pipes by default for both directions when transcoding named streams. Use #input=rtsp and/or #output=rtsp to select the previous RTSP transport.
+
+  - The exec backchannel now defaults to NUT rather than raw PCM. Use #format=pcm for raw PCM or #format=wav for WAV. Use #killtimeout=-1 instead of #killtimeout=0 to disable forced termination. Console logs now go to stderr.
+
+  - The new slim Docker image does not include FFmpeg, Python or hardware drivers.
 
 
-  WebUI and MSE
+  Audio transcoding
 
 
-  - Major rewrite of the MSE player (71f9f7da)
+  - Add native AAC-LC encoding and decoding in pure Go #2855 (818c5af)
 
-  - Rewrite VideoMSE as a JavaScript API (f2f8ab27)
+  - Add native G.722 encoding and decoding in pure Go for WebRTC, MSE and RTSP backchannel #2850 (fc70741)
 
-  - Remove the video src attribute instead of setting it to an empty string #2102 (822f1337)
-
-  - Auto-mute video only when autoplay is blocked #2665 (877940a4)
-
-  - Stop microphone tracks when the peer connection is dropped #2666 (1b926fa2)
-
-  - Fixes to the MSE player (47a83bb0)
+  - Refactor audio transcoding and add full stereo support #2852 (5fdaf6b)
 
   - …
 
 
-  Full release notes: https://github.com/AlexxIT/go2rtc/releases/tag/v1.10.0
+  Full release notes: https://github.com/AlexxIT/go2rtc/releases/tag/v1.11.0
 
 developer: Alexey Khit
 website: https://go2rtc.org/
