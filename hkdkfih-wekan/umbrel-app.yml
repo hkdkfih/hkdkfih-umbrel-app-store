@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.64"
+version: "13.69"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,22 +47,20 @@ releaseNotes: >-
   In short
 
 
-  - The recovered RISC-V Snaps for v13.61 and v13.62
+  - The recovered v13.66 RISC-V Snaps for WeKan and Ondra
 
-  - passed startup and desktop registration under strict confinement on Ubuntu.
+  - passed startup checks. Both served the sign-in page with bundled FerretDB.
 
-  - Imported YouTrack boards can retain their Sync source.
+  - Snap startup now repairs older OAuth and Sandstorm indexes that could
 
-  - With self-registration off, only site admins can invite people to register
-
-  - unless an admin explicitly enables domain invitations.
+  - still cause repeated restarts after upgrading to v13.68.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.64
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.69
 
 developer: WeKan Team
 website: https://wekan.fi/
