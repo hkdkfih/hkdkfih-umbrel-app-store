@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: media
 name: Lychee
-version: "7.13.1"
+version: "7.13.2"
 tagline: A great looking and easy-to-use photo management system
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-lychee/icon.png
 description: >-
@@ -47,27 +47,40 @@ releaseNotes: >-
   🏕 Features
 
 
-  - Fixes search header disappearing on mobile after hard-refreshing a search results URL
+  - Import from server improvements
 
-  - Fix vp
+  - feat(sitemap): serve a Google sitemap of guest-browsable albums
 
-  - Fix s3 loading on Version 8
+  - fix(upload): reject duplicates of guest uploads instead of linking them
 
-  - Fix view clear at version update
+  - fix(v8): add close button to left menu on narrow screens
 
-  - deps updates
+  - fix(album): make Open gallery scroll to the photos in v8
 
-  - fix(jobs): treat duplicate skips as handled outcome instead of failure
+  - feat(users): separate share and edit rights from upload rights
 
-  - feat(upload): query the outcome of async uploads by provisional ID
+  - Make description limit configurable
 
-  - fix translation
+  - feat(v8): use video.js + fix interaction + fix full screen
+
+  - fix(headers): trim security headers so API responses fit the default buffer
+
+  - investigate album delete timout with large number of photos
+
+  - major(delete): delete photos via trash purged in the background
+
+  - fix(webshop): mount Mollie card fields on v8 without PrimeVue tokens
+
+  - fix(shop): allow-list additional_data keys passed to Omnipay purchase
+
+  - Fix UI in webshop
+
+  - Speed up tests
+
+  - …
 
 
-  👒 Dependencies
-
-
-  Full release notes: https://github.com/LycheeOrg/Lychee/releases/tag/v7.13.1
+  Full release notes: https://github.com/LycheeOrg/Lychee/releases/tag/v7.13.2
 
 developer: LycheeOrg
 website: https://lycheeorg.dev/
