@@ -10,7 +10,7 @@ environment:
     note: IANA time zone used for charging plans and dynamic tariffs, such as Europe/London or America/New_York.
 category: automation
 name: evcc
-version: "0.321.0"
+version: "0.321.1"
 tagline: Solar charging for your electric vehicle
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-evcc/icon.png
 description: >-
@@ -47,35 +47,23 @@ description: >-
 
   Storage: 200 MB → 1 GB
 releaseNotes: >-
-  Breaking Changes 🚨
+  Other Changes ☀️
 
 
-  - EEBus: require failsafe limits
+  - Circuit: time out phase currents on power read failure
 
-  - Forecast: publish solar timeseries separately from solar details
+  - Vehicle (Subaru): update API headers and client version
 
-  - Fritz smarthome: use meter reading for total energy
-
-  - Revert "Forecast: publish solar timeseries separately from solar details (BC)"
-
-  - Site: replace green share by autarky
-
-  - Time zone: configurable in site settings
-
-  - ioBroker.bmw: switch to rest-api and add geofencing
+  - Zaptec: use documented token endpoint instead of OIDC discovery
 
 
-  What it means for you
+  Bug Fixes 🐞
 
 
-  - Most users can update without doing anything. The changes to look at are the new time zone setting, which affects repeating charging plans, and the Fritz smarthome, ioBroker BMW and EEBus grid operator changes if you use them.
-
-  - Could affect anyone
-
-  - …
+  - EU Data Act: fix login after identity kit 2.0 change
 
 
-  Full release notes: https://github.com/evcc-io/evcc/releases/tag/0.321.0
+  Full release notes: https://github.com/evcc-io/evcc/releases/tag/0.321.1
 
 developer: evcc.io
 website: https://evcc.io/
