@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.72"
+version: "13.73"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,36 +47,24 @@ releaseNotes: >-
   In short
 
 
-  - The s390x launcher starts under QEMU. Sixteen v13.67 ZIPs,
+  - OpenProject live checks cover List Sync in Chromium and can
 
-  - sixteen single-file executables and two AppImages await testing.
+  - require a custom-field array with typed values before reporting success. macOS
 
-  - Bun passed connection tests on Linux ARM64 with glibc and musl and
+  - editor sandboxes can use Docker Desktop, with an opt-out and documented
 
-  - browser tests on FreeBSD ARM64, Linux x64 and both Mac architectures.
+  - security trade-offs. A shared editor entry point exposes the contributor rules.
 
-  - Twelve Snaps passed file checks.
+  - Documentation now reflects Undo / Redo, custom board roles and the current
 
-  - Jira and OpenProject skip ambiguous options. Jira imports preserve privacy,
-
-  - archive and deletion records and project picker types. Cloud checks cover
-
-  - formatted edits. Redmine priority moves preserve notes and links.
-
-  - Release inventories include shared dependencies and can be rebuilt from
-
-  - v13.31 onward. ARM64 builds can use verified Node.js archives when Docker
-
-  - tags lag. Advisory reports recover missing repository names.
-
-  - Build reports identify skipped jobs.
+  - compliance and release-recovery information.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.72
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.73
 
 developer: WeKan Team
 website: https://wekan.fi/
