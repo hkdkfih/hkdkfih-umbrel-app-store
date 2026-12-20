@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: OliveTin
-version: "3000.24.1"
+version: "3000.24.2"
 tagline: Safe, simple buttons for your shell commands
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-olivetin/icon.png
 description: >-
@@ -31,39 +31,39 @@ description: >-
 
   Storage: 100 MB → 500 MB
 releaseNotes: >-
-  Security
-
-
-  - security: GHSA-2xh2-fhhx-q3xm (HIGH) disable local user credentials whose env template cannot be expanded
-
-  - security: GHSA-68qv-7g67-q5pj (HIGH) build the config from scratch on every reload
-
-  - security: GHSA-88r5-pjqv-x97h (HIGH) refuse custom-webui files that resolve outside custom-webui
-
-  - security: GHSA-wp27-cgpc-9jm7 (MED) enforce enabledExpression on every run
-
-
   Bug fixes
 
 
-  - fix: check plain argument defaults when an entity type has no name
+  - fix: accept theme links that point at the theme folder itself
 
-  - fix: compute fieldset keys in one pass and encode repeats unambiguously
+  - fix: apply an OAuth2 provider's addToUsergroup from the live config
 
-  - fix: do not leave entity types pending when their file cannot be watched or is shared
+  - fix: bound per-execution output and the cost of log filters
 
-  - fix: encode dashboard action keys unambiguously
+  - fix: build the whole config-tool package in make config-tool
 
-  - fix: give execution-started listeners a copy of the log entry
+  - fix: charge every log filter search to the scan budget
 
-  - fix: keep dashboard keys unique for repeated actions and title/type clashes
+  - fix: check a queued run's current action groups before it starts
 
-  - fix: keep entity watcher failures listed after the fallback load
+  - fix: check the action group queue when the config is reloaded
+
+  - fix: do not replace the config when its owner cannot be read
+
+  - fix: end OAuth2 sessions when a config reload removes their provider
+
+  - fix: escape entity values for their HTML context in titles and icons
+
+  - fix: escape entity values in display titles and action icons
+
+  - fix: fail closed on unset security settings when the config fails to decode
+
+  - fix: fail closed on unset webhook secrets in dashboard inline actions
 
   - …
 
 
-  Full release notes: https://github.com/OliveTin/OliveTin/releases/tag/3000.24.1
+  Full release notes: https://github.com/OliveTin/OliveTin/releases/tag/3000.24.2
 
 developer: James Read
 website: https://www.olivetin.app/
