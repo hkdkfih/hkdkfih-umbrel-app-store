@@ -12,7 +12,7 @@ environment:
       work on this address. Change it if you use a Tailscale or reverse-proxy domain.
 category: networking
 name: Pocket ID
-version: "3.2.0"
+version: "3.3.0"
 tagline: Passkey sign-in for all your self-hosted apps
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-pocket-id/icon.png
 description: >-
@@ -67,42 +67,36 @@ releaseNotes: >-
   Features
 
 
-  - end the session after a sign-in without staying signed in (7f4243e)
+  - log more details about sent emails (afa0f63)
 
-  - add a switch to sync SCIM users without groups (439dd9d)
+  - tell admins that login codes are off for admins when they ask for one (c2e0edb)
 
-  - show up to 12 apps as tiles on My apps (8635a64)
+  - widen the feature selection sheet when the photo has room (4bd6e8e)
+
+  - allow changing the resource URI of an API (f35f7c7)
+
+  - prefix generated tokens, API keys and client secrets with pid (5f37aa1)
+
+  - show the device sign-in QR code on phones (cebcc8f)
 
 
   Bug Fixes
 
 
-  - show the update banner only for a newer release (1021118)
+  - run the upgrade tool from /tmp first and fall back to the cache folder (31c2e7b)
 
-  - send SCIM emails with the work type (011d983)
+  - cap the size of a passkey registration response (f25db37)
 
-  - reject API access a client can't hold instead of dropping it (7126aef)
+  - require admin access to change CIMD clients that may use Pocket ID's API (bbdee9a)
 
-  - passkey registration fails in Firefox on Windows (aa7a8ad)
+  - reject oversized RSA device keys in session binding proofs (f8c61d2)
 
-  - hide the passkey warning from users who get login codes by email (fc4337d)
-
-
-  Other
-
-
-  - keep translations of changed source strings in Crowdin (43b08a6)
-
-  - start the Crowdin translation sync job after uploading sources (18c3e43)
-
-  - log successful email sends at debug level (20e15ec)
-
-  - add Slovenian language files (f35a1fb)
+  - reject session identifiers whose user ID isn't a UUID before activating an actor (a1fa75a)
 
   - …
 
 
-  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v3.2.0
+  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v3.3.0
 
 developer: Pocket ID
 website: https://pocket-id.org/
