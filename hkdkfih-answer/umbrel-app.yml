@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: social
 name: Apache Answer
-version: "2.0.3"
+version: "2.0.4"
 tagline: A Q&A platform for teams and communities
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-answer/icon.png
 description: >-
@@ -30,7 +30,22 @@ description: >-
   Memory: 256 MB → 1 GB
 
   Storage: 500 MB → 5 GB
-releaseNotes: ""
+releaseNotes: >-
+  New Features
+
+
+  - Add scoped, expiring personal access tokens so users and AI agents can call existing REST endpoints as their own account, with Bearer token authentication, revocation, a Settings → Personal access tokens page, and an administrator toggle under Admin → Security (disabled by default) (@hgaol #1686)
+
+  - Add AI translation for question and answer drafts, with translation controls in the editors and an administrator setting to enable or disable it (@hgaol #1611)
+
+  - Support the MCP Streamable HTTP transport at POST /answer/api/v1/mcp alongside the legacy SSE endpoint (@shaktimaan00 #1684)
+
+  - Add the get_question_detail tool to the MCP server, and expose the semantic_search tool to external MCP clients when a VectorSearch plugin is enabled (@shaktimaan00 #1683 #1681)
+
+  - …
+
+
+  Full release notes: https://github.com/apache/answer/releases/tag/v2.0.4
 
 developer: Apache Software Foundation
 website: https://answer.apache.org/
