@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: Huginn
-version: "2026.11.30"
+version: "2026.12.21"
 tagline: Build agents that monitor and act on your behalf
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-huginn/icon.png
 description: >-
@@ -31,18 +31,20 @@ description: >-
 
   Storage: 2 GB → 10 GB
 releaseNotes: >-
-  - This security release strips Set-Cookie from restricted Agent web responses. On a shared instance with the default settings, this prevents a non-admin user's Agent from setting cookies on the Huginn origin. Instances that explicitly enable ALLOW_UNRESTRICTED_AGENT_WEB_RESPONSES allow those headers.
+  - This security release fixes several issues affecting shared Huginn installations. No database migration is required.
 
-  - To connect or reauthorize an OAuth service, use the Services page. Huginn now starts authorization with a CSRF-protected POST. Bookmarks or scripts that start authorization with a GET request will receive a 404. Existing connections and provider callback URLs continue to work. No database migration is required.
+  - Restrict Liquid access to Agents and key-value stores owned by the current user, and validate association ownership before rendering options. Thanks to @oz9un and @NixAudits for reporting the cross-user data disclosure issues. GHSA-9h49-qjrh-373h
 
-  - TelegramAgent preserves long runs of punctuation when splitting text and media captions. Its setup instructions identify which bot to start for private notifications.
+  - Disable local module loading in JqAgent, including access to JSON files through jq imports. Thanks to @itaya12 for the report. See the upgrade notes for migration and credential rotation guidance. GHSA-hvr4-hrrg-9g8x
 
-  - The uri_expand filter follows HTTP 308 redirects.
+  - Skip filesystem checks in ShellCommandAgent validation when insecure Agents are disabled. Thanks to @web-hacker-team for the report. GHSA-9jvh-68wq-3457
+
+  - Honor the configured AGENT_PROXY in the Liquid uri_expand filter when an Agent opts in. Thanks to @NixAudits for the report. GHSA-42g2-8wr5-874m
 
   - …
 
 
-  Full release notes: https://github.com/huginn/huginn/releases/tag/v2026.11.30
+  Full release notes: https://github.com/huginn/huginn/releases/tag/v2026.12.21
 
 developer: Huginn
 website: https://github.com/huginn/huginn
