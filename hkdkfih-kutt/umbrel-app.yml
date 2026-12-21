@@ -10,7 +10,7 @@ environment:
     note: Domain (and port) shown in your short links. Only change it if your Umbrel is reachable under your own domain through a tunnel or reverse proxy, for example s.example.com.
 category: networking
 name: Kutt
-version: "3.2.6"
+version: "3.2.7"
 tagline: A modern URL shortener with stats and custom domains
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-kutt/icon.png
 description: >-
@@ -46,7 +46,11 @@ description: >-
   Memory: 256 MB → 512 MB
 
   Storage: 500 MB → 2 GB
-releaseNotes: ""
+releaseNotes: >-
+  - Update packages to fix vulnerabilities
+
+
+  Full release notes: https://github.com/thedevs-network/kutt/releases/tag/v3.2.7
 
 developer: The Devs
 website: https://kutt.to/
