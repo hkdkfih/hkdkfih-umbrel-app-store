@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.73"
+version: "13.77"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,24 +47,24 @@ releaseNotes: >-
   In short
 
 
-  - OpenProject live checks cover List Sync in Chromium and can
+  - WeKan JSON imports keep each list attached to its original
 
-  - require a custom-field array with typed values before reporting success. macOS
+  - swimlane. The List Watch icon now renders correctly on desktop and mobile.
 
-  - editor sandboxes can use Docker Desktop, with an opt-out and documented
+  - Dependency badge colors and icons are restricted to safe allowlisted values,
 
-  - security trade-offs. A shared editor entry point exposes the contributor rules.
+  - with rejected presentation values recorded in Admin Panel / Problems.
 
-  - Documentation now reflects Undo / Redo, custom board roles and the current
+  - FerretDB's causal readConcern fix has regression coverage for the driver's
 
-  - compliance and release-recovery information.
+  - afterClusterTime timestamp across all four write commands.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.73
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.77
 
 developer: WeKan Team
 website: https://wekan.fi/
