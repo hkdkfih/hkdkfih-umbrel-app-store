@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: OliveTin
-version: "3000.24.2"
+version: "3000.24.3"
 tagline: Safe, simple buttons for your shell commands
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-olivetin/icon.png
 description: >-
@@ -34,36 +34,44 @@ releaseNotes: >-
   Bug fixes
 
 
-  - fix: accept theme links that point at the theme folder itself
-
-  - fix: apply an OAuth2 provider's addToUsergroup from the live config
-
-  - fix: bound per-execution output and the cost of log filters
-
-  - fix: build the whole config-tool package in make config-tool
-
-  - fix: charge every log filter search to the scan budget
-
-  - fix: check a queued run's current action groups before it starts
-
-  - fix: check the action group queue when the config is reloaded
-
-  - fix: do not replace the config when its owner cannot be read
-
-  - fix: end OAuth2 sessions when a config reload removes their provider
-
-  - fix: escape entity values for their HTML context in titles and icons
-
-  - fix: escape entity values in display titles and action icons
-
-  - fix: fail closed on unset security settings when the config fails to decode
-
-  - fix: fail closed on unset webhook secrets in dashboard inline actions
-
-  - …
+  - fix(deps): update picocrank to 1.44.0, which keeps a pinned sidebar below the header
 
 
-  Full release notes: https://github.com/OliveTin/OliveTin/releases/tag/3000.24.2
+  Others
+
+
+  - Next
+
+
+  Container images (from GitHub)
+
+
+  - docker pull ghcr.io/olivetin/olivetin:3000.24.3
+
+
+  Container images (on Docker Hub)
+
+
+  - docker pull docker.io/jamesread/olivetin:3000.24.3
+
+
+  Upgrade warnings, or breaking changes
+
+
+  - No such issues between the last release and this version.
+
+
+  Useful links
+
+
+  - Which download do I need?
+
+  - Ask for help and chat with others users in the Discord community
+
+  - Thanks for your interest in OliveTin!
+
+
+  Full release notes: https://github.com/OliveTin/OliveTin/releases/tag/3000.24.3
 
 developer: James Read
 website: https://www.olivetin.app/
