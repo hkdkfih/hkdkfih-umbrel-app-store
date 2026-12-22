@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: developer
 name: ByteStash
-version: "1.6.2"
+version: "1.6.3"
 tagline: Store and organise your code snippets
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-bytestash/icon.png
 description: >-
@@ -34,12 +34,16 @@ releaseNotes: >-
   Important
 
 
-  - This version introduces a couple of security patches, update immediately. The ADMIN_USERNAMES environment variable has been removed, to regain admin, use the new CLI as described in the README file.
+  - This version includes a security patch, update immediately if you have ever run ByteStash with DISABLE_ACCOUNTS=true and have since enabled accounts. Anonymous API keys and sessions no longer work once accounts are enabled. Accounts registered while DISABLE_ACCOUNTS=true are not removed, so check Admin > Users for any you don't recognise.
 
-  - [sec] admin grants via CLI, revoke deactivated users' API keys
+  - [sec] attach SBOM attestations to published Docker images
+
+  - feat(i18n): add Catalan locale
+
+  - [sec] stop anonymous credentials working once accounts are enabled
 
 
-  Full release notes: https://github.com/jordan-dalby/ByteStash/releases/tag/v1.6.2
+  Full release notes: https://github.com/jordan-dalby/ByteStash/releases/tag/v1.6.3
 
 developer: Jordan Dalby
 website: https://github.com/jordan-dalby/ByteStash
