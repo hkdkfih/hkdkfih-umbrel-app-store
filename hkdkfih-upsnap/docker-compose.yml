@@ -2,7 +2,7 @@ version: "3.7"
 
 services:
   server:
-    image: ghcr.io/seriousm4x/upsnap:5.7.6@sha256:03930d22263f1fba9fc8f56c3ecf2f988a8b95b0aaa87f3bf2441a726fe3ac3f
+    image: ghcr.io/seriousm4x/upsnap:5.7.7@sha256:a89dc32f05d30ac134c2e099d4e4b3ab5247cb36275e7cbd1297957ec1fbeeba
     user: "1000:1000"
     # Host networking is required: Wake-on-LAN magic packets are broadcasts to the local network,
     # and device discovery (nmap) and ping must reach LAN hosts directly, which a Docker bridge

@@ -10,7 +10,7 @@ environment:
     note: IANA time zone used for scheduled wake and shutdown times, such as Europe/London or America/New_York.
 category: networking
 name: UpSnap
-version: "5.7.6"
+version: "5.7.7"
 tagline: Wake up your computers with one click
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-upsnap/icon.png
 description: >-
@@ -49,27 +49,18 @@ description: >-
 
   Note: Uses host networking for Wake-on-LAN
 releaseNotes: >-
-  Features
-
-
-  - feat(i18n): add Catalan (ca-ES)
-
-
   Bug fixes
 
 
-  - fix: auth refresh could lead to empty dashboard, close #1790
+  - fix: network scan shows no results because template sorts state in place, close #1793
+
+  - fix: network scan toast not showing
 
 
   Others
 
 
-  - add catalan to readme
-
-  - update deps, use new svelte syntaxes
-
-
-  Full release notes: https://github.com/seriousm4x/UpSnap/releases/tag/5.7.6
+  Full release notes: https://github.com/seriousm4x/UpSnap/releases/tag/5.7.7
 
 developer: seriousm4x
 website: https://github.com/seriousm4x/UpSnap
