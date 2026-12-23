@@ -2,7 +2,7 @@ manifestVersion: 1
 id: hkdkfih-big-agi
 category: ai
 name: Big-AGI
-version: "2.1.4"
+version: "2.2.0"
 tagline: A multi-model AI workspace for chatting with many models at once
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-big-agi/icon.png
 description: >-
@@ -43,25 +43,28 @@ description: >-
 
   Note: Local models need the Ollama app and their own memory
 releaseNotes: >-
-  Big-AGI 2.1.4 - Resilient Rodent
+  Big-AGI 2.2.0 - Porcupine
 
 
-  - Error handling and streaming were reworked: vendor errors, dropped connections and truncated replies are reported with their cause, and heavy Beams no longer freeze the page. Also in this release: GPT-6.3 Astra, Fable 5.2, Gemini 4 and Nano Banana 3, a new Export and Import, and security fixes. Self-hosters should upgrade. 577 commits since 2.1.3.
+  Two security flaws to act on, and new models.
 
 
-  Resilience
+  - Self-hosters: upgrade. On Vercel, other people's requests could be read while the server handled them. Before 2.1.2, server-side vendor keys could be sent to a host set by the caller. Both have been used in attacks. 139 commits since 2.1.4.
 
 
-  - Errors: the provider's own message and code, what to do next, and the details one click away
+  Security
 
-  - Truncated replies: a stream that ends before its final status says the answer may be incomplete ; vendor stop reasons map to truncated, filtered or failed
 
-  - Connection failures: reported as offline, dropped mid-response, or cut by the hosting platform, in the browser with Direct Connection and on the server; a complete response is kept when the connection fails after its end
+  - Installs on Vercel must update. The server could be made to read other requests in flight: chat text, keys typed into the app, request headers. It now connects to public addresses only on Vercel: advisory
+
+  - If you ever ran a version before 2.1.2 with vendor keys on the server and no access control in front, replace those keys, whatever you run today: advisory
+
+  - Delete or protect old deployments on Vercel and Cloudflare Pages: they stay online with old code and keys
 
   - …
 
 
-  Full release notes: https://github.com/enricoros/big-AGI/releases/tag/v2.1.4
+  Full release notes: https://github.com/enricoros/big-AGI/releases/tag/v2.2.0
 
 developer: Enrico Ros
 website: https://big-agi.com/
