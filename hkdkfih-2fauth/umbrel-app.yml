@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: 2FAuth
-version: "9.1.0"
+version: "10.0.0"
 tagline: Your two-factor codes, in a web app you own
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-2fauth/icon.png
 description: >-
@@ -44,34 +44,26 @@ description: >-
 
   Storage: 500 MB → 1 GB
 releaseNotes: >-
-  - ⚠️ This is a security release
+  - ⚠️ This is an important security release.
 
-  - Administrators are strongly advised to review the security advisories for this version and to audit their user accounts for unexpected creations or privilege changes if the configuration of their instances matches the specific conditions described in those advisories (mainly reverse-proxy mode).
+  - > [!WARNING]
+
+  - > Please read the Upgrading to v10 guide to learn about the changes that require you to take specific actions.
+
+  - > Administrators are strongly advised to audit their user accounts for unexpected creations or privilege changes.
+
+  - > This version drops PHP 8.4 support.
 
 
   Added
 
 
-  - When a user transfers ownership of a 2FA account, they receive an email confirming the transfer has been completed.
-
-
-  Removed
-
-
-  - 2FAuth no longer supports the image otpauth URI parameter in order to reduce its attack surface. This removal does not affect official icon fetching, icon packs, or icon upload.
-
-
-  Fixed
-
-
-  - Security advisory GHSA-qvwg-2j2m-x3hx : OTP Preview Image Fetch Bypasses the Public-Address Guard Through the Configured HTTP Proxy
-
-  - Security advisory GHSA-85r4-9838-9hj7 : SSO callback still signs users in after Single Sign-On is disabled
+  - New admin setting (Admin > Auth > Passwords) to enforce strong passwords (letters, mixed case, numbers and symbols). It only applies to newly set passwords: existing passwords remain valid.
 
   - …
 
 
-  Full release notes: https://github.com/Bubka/2FAuth/releases/tag/v9.1.0
+  Full release notes: https://github.com/Bubka/2FAuth/releases/tag/v10.0.0
 
 developer: Bubka
 website: https://docs.2fauth.app/
