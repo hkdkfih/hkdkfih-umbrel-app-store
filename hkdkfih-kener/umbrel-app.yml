@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: Kener
-version: "4.3.0"
+version: "4.3.1"
 tagline: A stunning, modern status page for your services
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-kener/icon.png
 description: >-
@@ -43,36 +43,12 @@ description: >-
 
   Note: Storage grows with monitor history
 releaseNotes: >-
-  - fix: stop the day detail popup scrollbar from flickering
+  - fix(seed): use ORIGIN as the Site URL of a new install
 
-  - fix(deps): npm-run-all and glob are dev dependencies
-
-  - fix(deps): move SvelteKit 2 and fast-xml-parser past their advisories
-
-  - fix(security): cap email length before the quadratic email regex runs
-
-  - fix(notifications): label maintenance email times as UTC
-
-  - fix(auth): make Log out work over plain HTTP and under a base path
-
-  - feat(i18n): add Finnish (fi) translation
-
-  - fix(maintenances): limit upcoming query by event id before joining monitors
-
-  - fix(account): preserve session cookie on invalid invitation links
-
-  - feat: add joined/separated layout option for status bars
-
-  - fix(maintenances): count past events once and read each list in one query
-
-  - fix(maintenances): list a recurring maintenance once, with its next date
-
-  - feat(monitors): let a heartbeat monitor skip DEGRADED and go straight to DOWN
-
-  - …
+  - fix(notifications): make links work when the Site URL ends with a slash
 
 
-  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.3.0
+  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.3.1
 
 developer: Raj Nandan Sharma
 website: https://kener.ing/
