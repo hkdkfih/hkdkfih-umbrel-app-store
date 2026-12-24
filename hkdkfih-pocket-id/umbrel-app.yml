@@ -12,7 +12,7 @@ environment:
       work on this address. Change it if you use a Tailscale or reverse-proxy domain.
 category: networking
 name: Pocket ID
-version: "3.3.0"
+version: "3.4.0"
 tagline: Passkey sign-in for all your self-hosted apps
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-pocket-id/icon.png
 description: >-
@@ -63,40 +63,34 @@ releaseNotes: >-
 
   - > Coming from v2? v3 has some breaking changes, please follow the migration guide.
 
+  - This release once again includes many security improvements. We recently got access to Anthropic's OSS Scanner, and we aim to fix every reported issue we consider valid, even though most of them only affect edge cases.
+
 
   Features
 
 
-  - log more details about sent emails (afa0f63)
-
-  - tell admins that login codes are off for admins when they ask for one (c2e0edb)
-
-  - widen the feature selection sheet when the photo has room (4bd6e8e)
-
-  - allow changing the resource URI of an API (f35f7c7)
-
-  - prefix generated tokens, API keys and client secrets with pid (5f37aa1)
-
-  - show the device sign-in QR code on phones (cebcc8f)
+  - add optional coordinator to the Helm chart to run more than 4 replicas (#2035)
 
 
   Bug Fixes
 
 
-  - run the upgrade tool from /tmp first and fall back to the cache folder (31c2e7b)
+  - replicas starting together on an empty Postgres database can fail to create the built-in API (1622513)
 
-  - cap the size of a passkey registration response (f25db37)
+  - wait for Postgres at startup instead of exiting while it's unreachable (6854c65)
 
-  - require admin access to change CIMD clients that may use Pocket ID's API (bbdee9a)
+  - external network filter in the audit log shows no entries (26575d3)
 
-  - reject oversized RSA device keys in session binding proofs (f8c61d2)
+  - merge patches with many members can block the database (ee28dc7)
 
-  - reject session identifiers whose user ID isn't a UUID before activating an actor (a1fa75a)
+  - group custom claims with many values can block the database (2cd43f6)
+
+  - callback URLs without a path match every path of the host (5583745)
 
   - …
 
 
-  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v3.3.0
+  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v3.4.0
 
 developer: Pocket ID
 website: https://pocket-id.org/
