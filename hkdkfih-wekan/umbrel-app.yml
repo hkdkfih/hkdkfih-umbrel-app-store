@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.79"
+version: "13.83"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,22 +47,22 @@ releaseNotes: >-
   In short
 
 
-  - Existing-file sanitization now fails closed if dangerous stored
+  - Select several projects at once from Nextcloud Deck,
 
-  - XML/SVG cannot be safely processed. Export backpressure cleanup now handles
+  - Vikunja, Focalboard, Taiga, Fizzy and Plane. Repeating
 
-  - compression streams across board, admin CSV, and external exports. Regression
+  - a connected import can recover missing cards and files while preserving local
 
-  - coverage also exercises uploaded SVG versions and rejection of unsigned SAML
+  - edits. Redmine and OpenProject keep journal IDs to prevent duplicate
 
-  - responses.
+  - comments during Sync.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.79
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.83
 
 developer: WeKan Team
 website: https://wekan.fi/
