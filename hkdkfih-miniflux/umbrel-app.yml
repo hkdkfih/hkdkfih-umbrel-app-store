@@ -10,7 +10,7 @@ environment:
     note: Set to 1 to subscribe to feeds on your local network, such as RSSHub running on this Umbrel.
 category: social
 name: Miniflux
-version: "2.3.6"
+version: "2.3.7"
 tagline: A minimalist and opinionated feed reader
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-miniflux/icon.png
 description: >-
@@ -53,16 +53,26 @@ releaseNotes: >-
   New features
 
 
-  - Added POST /v1/entries/{entryID}/share and DELETE /v1/entries/{entryID}/share to share and unshare entries through the API. Sharing returns the entry's share code, or the existing one if the entry is already shared. The Go client gains ShareEntry and UnshareEntry.
+  - API improvements
 
-  - Brought the filters of GET /v1/entries/ids in line with GET /v1/entries: sorting, feed and category scope, time and ID boundaries, search, multiple statuses, tags, and visibility. The Go client's EntryIDsFilter supports the new filters.
+  - Endpoints that take a JSON body now require the Content-Type: application/json header and return 415 Unsupported Media Type without it. This stops other websites from submitting hidden JSON through a form. If you call the API from your own scripts, make sure they send this header. The official Go and Python clients already do, and POST /v1/import still accepts any content type.
 
-  - Added a FreeBSD ARM64 binary (miniflux-freebsd-arm64) to the release builds.
+  - POST /v1/import now returns the number of feeds created and already existing, and the list of skipped feeds.
+
+  - Integrations
+
+  - Gotify notifications can now be turned on for each feed, with an optional token per feed. If you already use Gotify, your current feeds keep sending notifications, but you need to turn it on for each new feed.
+
+  - OPML import
+
+  - Invalid feeds are now skipped and reported instead of stopping the import halfway.
+
+  - Feed content
 
   - …
 
 
-  Full release notes: https://github.com/miniflux/v2/releases/tag/2.3.6
+  Full release notes: https://github.com/miniflux/v2/releases/tag/2.3.7
 
 developer: Frédéric Guillot
 website: https://miniflux.app/
