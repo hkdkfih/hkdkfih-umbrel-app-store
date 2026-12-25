@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "13.83"
+version: "13.90"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,22 +47,26 @@ releaseNotes: >-
   In short
 
 
-  - Select several projects at once from Nextcloud Deck,
+  - Planka imports restore card covers. Batch imports can
 
-  - Vikunja, Focalboard, Taiga, Fizzy and Plane. Repeating
+  - match active usernames or keep people separate. Site admins can review
 
-  - a connected import can recover missing cards and files while preserving local
+  - and combine numbered imported accounts. The WeKan website uses
 
-  - edits. Redmine and OpenProject keep journal IDs to prevent duplicate
+  - existing translations for visitors who enable JavaScript. Untranslated
 
-  - comments during Sync.
+  - text stays in English.
+
+  - Release updates keep the Markdown installation guide and version
+
+  - manifest in sync.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.83
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v13.90
 
 developer: WeKan Team
 website: https://wekan.fi/
