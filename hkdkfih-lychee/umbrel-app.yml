@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: media
 name: Lychee
-version: "7.13.2"
+version: "8.0.0"
 tagline: A great looking and easy-to-use photo management system
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-lychee/icon.png
 description: >-
@@ -47,40 +47,42 @@ releaseNotes: >-
   🏕 Features
 
 
-  - Import from server improvements
+  - [cs] Use === null over is_null() and compare value on the right
 
-  - feat(sitemap): serve a Google sitemap of guest-browsable albums
+  - feat(v8): album comments (Pro)
 
-  - fix(upload): reject duplicates of guest uploads instead of linking them
+  - fix(policy): require unlock before public upload grant
 
-  - fix(v8): add close button to left menu on narrow screens
+  - fix(statistics): limit album statistics to browsable sub-albums
 
-  - fix(album): make Open gallery scroll to the photos in v8
+  - feat(download): let downloads follow the full photo access
 
-  - feat(users): separate share and edit rights from upload rights
+  - fix(download): minor
 
-  - Make description limit configurable
+  - fix(album): keep or remove the album password as the switch shows
 
-  - feat(v8): use video.js + fix interaction + fix full screen
+  - fix(people): keep long person names within their card
 
-  - fix(headers): trim security headers so API responses fit the default buffer
+  - fix: address issues found by testing the v8 UI
 
-  - investigate album delete timout with large number of photos
+  - Translations update from LycheeOrg - Weblate
 
-  - major(delete): delete photos via trash purged in the background
+  - [cs] Put each argument on its own line in multiline calls, indent chained calls
 
-  - fix(webshop): mount Mollie card fields on v8 without PrimeVue tokens
+  - fix: address more issues found by testing the v8 UI
 
-  - fix(shop): allow-list additional_data keys passed to Omnipay purchase
+  - feat(insights): public insights page (SE)
 
-  - Fix UI in webshop
+  - Edit a photo's GPS position from the edit form
 
-  - Speed up tests
+  - Fix Dockerfile
+
+  - [code-quality] Use self for own class references
 
   - …
 
 
-  Full release notes: https://github.com/LycheeOrg/Lychee/releases/tag/v7.13.2
+  Full release notes: https://github.com/LycheeOrg/Lychee/releases/tag/v8.0.0
 
 developer: LycheeOrg
 website: https://lycheeorg.dev/
