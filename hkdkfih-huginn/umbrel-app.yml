@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: Huginn
-version: "2026.12.21"
+version: "2026.12.25.2"
 tagline: Build agents that monitor and act on your behalf
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-huginn/icon.png
 description: >-
@@ -31,20 +31,14 @@ description: >-
 
   Storage: 2 GB → 10 GB
 releaseNotes: >-
-  - This security release fixes several issues affecting shared Huginn installations. No database migration is required.
+  - This follow-up security release updates Nokogiri to 1.19.8, Puma to 8.2.1, pdf-reader to 2.17.0, Bootsnap to 1.27.1, RDoc to 8.2.0, and rubyzip to 3.9.0. It also updates JSON, JWT, Net::HTTP, REXML, and URI for more robust input handling and validation.
 
-  - Restrict Liquid access to Agents and key-value stores owned by the current user, and validate association ownership before rendering options. Thanks to @oz9un and @NixAudits for reporting the cross-user data disclosure issues. GHSA-9h49-qjrh-373h
+  - Nokogiri fixes excessive memory and CPU use while parsing HTML, including through Huginn's Scenario and RSS sanitizers. Puma fixes a denial of service affecting deployments that expose Puma directly or through a TCP load balancer. The PDF reader update fixes excessive resource use while processing untrusted PDFs. Nokogiri release notes · Puma advisory · pdf-reader release notes
 
-  - Disable local module loading in JqAgent, including access to JSON files through jq imports. Thanks to @itaya12 for the report. See the upgrade notes for migration and credential rotation guidance. GHSA-hvr4-hrrg-9g8x
-
-  - Skip filesystem checks in ShellCommandAgent validation when insecure Agents are disabled. Thanks to @web-hacker-team for the report. GHSA-9jvh-68wq-3457
-
-  - Honor the configured AGENT_PROXY in the Liquid uri_expand filter when an Agent opts in. Thanks to @NixAudits for the report. GHSA-42g2-8wr5-874m
-
-  - …
+  - If you are already running v2026.12.25, update the bundle and restart Huginn, or recreate your containers from the new release images. If you are upgrading from an earlier version, follow the security upgrade instructions.
 
 
-  Full release notes: https://github.com/huginn/huginn/releases/tag/v2026.12.21
+  Full release notes: https://github.com/huginn/huginn/releases/tag/v2026.12.25.2
 
 developer: Huginn
 website: https://github.com/huginn/huginn
