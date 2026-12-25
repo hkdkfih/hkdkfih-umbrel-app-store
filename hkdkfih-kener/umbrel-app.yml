@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: Kener
-version: "4.3.1"
+version: "4.3.3"
 tagline: A stunning, modern status page for your services
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-kener/icon.png
 description: >-
@@ -43,12 +43,12 @@ description: >-
 
   Note: Storage grows with monitor history
 releaseNotes: >-
-  - fix(seed): use ORIGIN as the Site URL of a new install
+  - fix(roles): move a deleted role's users on MySQL 8
 
-  - fix(notifications): make links work when the Site URL ends with a slash
+  - fix(account): use the saved address for account emails
 
 
-  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.3.1
+  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.3.3
 
 developer: Raj Nandan Sharma
 website: https://kener.ing/
