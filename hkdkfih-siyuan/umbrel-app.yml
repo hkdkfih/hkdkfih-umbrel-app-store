@@ -10,7 +10,7 @@ environment:
     note: IANA time zone used for daily notes and timestamps, such as Europe/London or America/New_York.
 category: files
 name: SiYuan
-version: "3.9.0"
+version: "3.9.1"
 tagline: A privacy-first, self-hosted personal knowledge base
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-siyuan/icon.png
 description: >-
@@ -47,27 +47,39 @@ description: >-
 
   Storage: 1 GB → 10 GB
 releaseNotes: >-
-  Upgrade notice
-
-
-  - Existing flashcards migrate automatically to the new format, preserving review progress and history. If you sync flashcards across devices, upgrade every device you use to review them to v3.9.0 or later before resuming reviews. Migration details
-
-
   Overview
 
 
-  - Watch the release overview: YouTube
+  - Watch the release overview: Bilibili · Xiaohongshu · Douyin · WeChat Channels · Zhihu · YouTube
+
+  - This release adds database charts, supports batch import of Anki packages from a folder, and makes multi-line flashcards easier to create and edit.
+
+  - It also improves startup and sync performance and fixes repeated uploads during S3 sync across devices.
+
+  - Pasting large numbers of blocks and loading large documents are now smoother, and you can change the current flashcard’s deck assignments without leaving review.
 
 
-  Flashcards
+  Changelogs
 
 
-  - A single source can generate several cards, each with its own review schedule. Create grouped cloze, forward, and reverse flashcards, and organize them with tags, color flags, and suspension. Cards that belong to several decks share one review schedule, and scheduling presets let you set different review limits. The statistics view shows review progress and upcoming reviews.
+  - The following are the detailed changes in this version.
+
+
+  Enhancement
+
+
+  - Support creating charts from database data
+
+  - Keep the pinned document section fixed at the top of the document panel
+
+  - Lock all encrypted notebooks with a keyboard shortcut
+
+  - Improve performance when pasting, browsing, and deleting large numbers of blocks
 
   - …
 
 
-  Full release notes: https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0
+  Full release notes: https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1
 
 developer: SiYuan
 website: https://b3log.org/siyuan/en/
