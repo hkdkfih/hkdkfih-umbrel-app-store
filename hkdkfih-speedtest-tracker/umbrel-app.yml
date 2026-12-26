@@ -9,7 +9,7 @@ environment:
     note: Cron expression for automatic tests, for example "0 */2 * * *" for every two hours.
 category: networking
 name: Speedtest Tracker
-version: "1.15.3"
+version: "1.16.0"
 tagline: Keep an eye on your internet speed
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-speedtest-tracker/icon.png
 description: >-
@@ -38,12 +38,36 @@ description: >-
 
   Note: Each test uses your full bandwidth for a few seconds
 releaseNotes: >-
-  - task: bump filament to v5.12.2
+  - Feat(Ookla): Skip speedtests when the Ookla rate limit is reached
 
-  - release: v1.15.3
+  - fix: correct typos in internet connection check messages
+
+  - fix: use native Filament callouts for notification settings
+
+  - composer: bump nesbot/carbon from 3.15.1 to 3.16.1 in the composer-security group across 1 directory[bot] in
+
+  - task: sail php 8.5 and speedtest cli 1.3.0
+
+  - fix: restrict topbar speedtest action to admins
+
+  - task: remove zipstream-php and laravel-ignition from dependencies
+
+  - fix: isolate test environment
+
+  - fix: implement trusted proxy handling and logging for untrusted headers
+
+  - task: ignore local docs directory
+
+  - fix: add indexes to results table for improved query performance
+
+  - fix: chart filter validation
+
+  - fix: chart widgets use JSON paths for latency and jitter
+
+  - release: v1.16.0
 
 
-  Full release notes: https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.15.3
+  Full release notes: https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.16.0
 
 developer: Alex Justesen
 website: https://docs.speedtest-tracker.dev/
