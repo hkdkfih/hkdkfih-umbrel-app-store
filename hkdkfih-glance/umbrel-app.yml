@@ -9,7 +9,7 @@ environment:
     note: IANA time zone used by the clock and calendar widgets, such as America/New_York or Europe/London.
 category: files
 name: Glance
-version: "0.8.8"
+version: "0.8.9"
 tagline: A self-hosted dashboard that puts all your feeds in one place
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-glance/icon.png
 description: >-
@@ -46,43 +46,34 @@ description: >-
 
   Storage: 100 MB → 500 MB
 releaseNotes: >-
+  - The reddit widget no longer relies on the API and instead scrapes the data from the HTML. As a result, the search parameter and app-auth have been removed for now. request-url-template has also been removed and should be replaced with proxy. Other than that, it should work like before.
+
+
   Fixes
 
 
-  - Fixed issue with release widget when specifying repositories with include-prereleases (thanks @kevin9327)
+  - Round the current temperature in the weather widget
 
-  - Fixed the search widget preventing shortcuts including the S key from working (thanks @idpfaff)
+  - fix(iframe): give the iframe widget its documented default and minimum height
 
-  - Fixed markets chart rendering when all history values are 0 (thanks @HocVoNgThai)
+  - fix: sanitize URL separators out of page slugs derived from titles
 
-  - Fixed the "SHOW MORE" arrow icon when using custom fonts (thanks @hafizahmedzia)
+  - Fix adjacent environment variable substitution in the config
 
-  - Fixed the URL which opens when clicking on entries in the change detection widget (thanks @drshajul)
+  - fix(branding): resolve a user supplied app icon URL against base-url
 
-  - Fixed IPv6 addresses in sock-path not working for the docker-containers widget (thanks @cuishuang)
+  - Respect monitor and server stats timeouts longer than 5 seconds
 
-  - Fixed docker container children getting filtered when no category is specified (thanks @ethanstoner)
+  - Reject monitor sites without a URL instead of crashing on page load
 
+  - Keep the proxy URL when the proxy has multiple parameters
 
-  Fixed vulnerabilities
+  - Honor the TimeOnly layout in custom API templates
 
-
-  - A number of vulnerabilities have been fixed in this release, thanks to the following contributors:
-
-  - @Partha-dev01
-
-  - @akash111-hue
-
-  - @kishi78
-
-  - @AARUSHGAUR
-
-  - @Fluxmux
-
-  - @senti-man
+  - …
 
 
-  Full release notes: https://github.com/glanceapp/glance/releases/tag/v0.8.8
+  Full release notes: https://github.com/glanceapp/glance/releases/tag/v0.8.9
 
 developer: Svilen Markov
 website: https://github.com/glanceapp/glance
