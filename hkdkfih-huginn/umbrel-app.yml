@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: Huginn
-version: "2026.12.25.2"
+version: "2026.12.26"
 tagline: Build agents that monitor and act on your behalf
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-huginn/icon.png
 description: >-
@@ -31,14 +31,25 @@ description: >-
 
   Storage: 2 GB → 10 GB
 releaseNotes: >-
-  - This follow-up security release updates Nokogiri to 1.19.8, Puma to 8.2.1, pdf-reader to 2.17.0, Bootsnap to 1.27.1, RDoc to 8.2.0, and rubyzip to 3.9.0. It also updates JSON, JWT, Net::HTTP, REXML, and URI for more robust input handling and validation.
-
-  - Nokogiri fixes excessive memory and CPU use while parsing HTML, including through Huginn's Scenario and RSS sanitizers. Puma fixes a denial of service affecting deployments that expose Puma directly or through a TCP load balancer. The PDF reader update fixes excessive resource use while processing untrusted PDFs. Nokogiri release notes · Puma advisory · pdf-reader release notes
-
-  - If you are already running v2026.12.25, update the bundle and restart Huginn, or recreate your containers from the new release images. If you are upgrading from an earlier version, follow the security upgrade instructions.
+  Docker images
 
 
-  Full release notes: https://github.com/huginn/huginn/releases/tag/v2026.12.25.2
+  - Production images now ship precompiled assets and both database adapters. Node.js and compilers stay in the build stages. In local arm64 builds, the single-process image was about 31% smaller and the multi-process image about 20% smaller than the previous GHCR images.
+
+  - Images use pinned build inputs and include SBOMs and build provenance for amd64 and arm64. GitHub artifact attestations sign the image digests, and the release workflow verifies and tests the images by digest before tagging them.
+
+  - The multi-process image now has a web health check. The Docker examples use user-defined networks.
+
+
+  Agent changes
+
+
+  - CSV Agent keeps values under their headers and leaves missing values blank. Without use_fields, it includes every field in the batch. Set use_fields to keep the same columns across exports. Upgrade notes
+
+  - …
+
+
+  Full release notes: https://github.com/huginn/huginn/releases/tag/v2026.12.26
 
 developer: Huginn
 website: https://github.com/huginn/huginn
