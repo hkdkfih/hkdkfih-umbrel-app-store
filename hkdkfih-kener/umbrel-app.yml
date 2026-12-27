@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: Kener
-version: "4.3.3"
+version: "4.3.8"
 tagline: A stunning, modern status page for your services
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-kener/icon.png
 description: >-
@@ -43,12 +43,20 @@ description: >-
 
   Note: Storage grows with monitor history
 releaseNotes: >-
-  - fix(roles): move a deleted role's users on MySQL 8
+  - Kener has a new menu item, Log out everywhere. It ends all your sessions, in every browser and on every device. If you come from v4.3.7, this upgrade signs nobody out.
 
-  - fix(account): use the saved address for account emails
+  - Log out still ends the session in that browser only. API keys keep working.
+
+  - Deactivating a user ends their sessions for good. If you activate the user again, they must sign in again.
+
+  - At the start, Kener adds the column users.session_version to the database by itself. If you go back to v4.3.7, sessions that v4.3.8 ended work again there.
+
+  - If you come from v4.3.6 or earlier, first read What to do for v4.3.7, because it has a step before the upgrade.
+
+  - Upgrade now and follow What to do in the changelog.
 
 
-  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.3.3
+  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.3.8
 
 developer: Raj Nandan Sharma
 website: https://kener.ing/
