@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "14.01"
+version: "14.07"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,18 +47,18 @@ releaseNotes: >-
   In short
 
 
-  - Site administrators can review all duplicate card numbers,
+  - The Yiddish Board View menu and related help now use the same
 
-  - restore confirmed repairs from private backups and assign administrators
+  - Yiddish name. The translation checker accepts the standalone 3D label.
 
-  - to boards and templates that need one.
+  - The build menus put Git commands under 1 and release shortcuts under 6.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v14.01
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v14.07
 
 developer: WeKan Team
 website: https://wekan.fi/
