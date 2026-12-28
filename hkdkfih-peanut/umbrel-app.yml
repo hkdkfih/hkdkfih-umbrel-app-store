@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: PeaNUT
-version: "6.3.0"
+version: "6.4.0"
 tagline: A tiny dashboard for your UPS
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-peanut/icon.png
 description: >-
@@ -37,24 +37,18 @@ description: >-
 
   Note: Needs a NUT server your UPS is connected to
 releaseNotes: >-
-  - Outlet Management
+  - Show the clients connected to a UPS on its device page
 
-  - Generate Playwright test credentials at runtime
+  - Check the token and bucket in the InfluxDB connection test
 
-  - Simplify generated test credential assignments
+  - Require authentication for /api/ws unless auth is disabled
 
-  - Stop logging the AUTH_SECRET value at startup
+  - Return HTTP 401 for failed credentials sign-ins
 
-  - Enable security lint rules from eslint-plugin-node-security and eslint-plugin-secure-coding
-
-  - Add Russian (ru) translation
-
-  - Optionally load chart history from InfluxDB
-
-  - Reset chart data when the composite device id changes
+  - Add Arabic (ar) translation with right-to-left layout
 
 
-  Full release notes: https://github.com/Brandawg93/PeaNUT/releases/tag/v6.3.0
+  Full release notes: https://github.com/Brandawg93/PeaNUT/releases/tag/v6.4.0
 
 developer: Brandawg93
 website: https://github.com/Brandawg93/PeaNUT
