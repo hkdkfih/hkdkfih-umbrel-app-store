@@ -12,7 +12,7 @@ environment:
       work on this address. Change it if you use a Tailscale or reverse-proxy domain.
 category: networking
 name: Pocket ID
-version: "3.4.0"
+version: "3.5.0"
 tagline: Passkey sign-in for all your self-hosted apps
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-pocket-id/icon.png
 description: >-
@@ -59,38 +59,40 @@ description: >-
 
   Note: Needs HTTPS with a trusted certificate for passkeys
 releaseNotes: >-
-  - > [!WARNING]
-
-  - > Coming from v2? v3 has some breaking changes, please follow the migration guide.
-
-  - This release once again includes many security improvements. We recently got access to Anthropic's OSS Scanner, and we aim to fix every reported issue we consider valid, even though most of them only affect edge cases.
+  - This release contains many security related fixes, found with LLMs. All the findings don't have a big impact but in the age of AI supported attacks it's better to be safe than sorry. One advisory has been published.
 
 
   Features
 
 
-  - add optional coordinator to the Helm chart to run more than 4 replicas (#2035)
+  - add a token revocation endpoint (3cb7b41)
 
 
   Bug Fixes
 
 
-  - replicas starting together on an empty Postgres database can fail to create the built-in API (1622513)
+  - show new API keys on a single line (d41e9e8)
 
-  - wait for Postgres at startup instead of exiting while it's unreachable (6854c65)
+  - members of an LDAP group with an invalid name are no longer synced (#2052)
 
-  - external network filter in the audit log shows no entries (26575d3)
+  - signup links can add users to any group with only users:invite (#2056)
 
-  - merge patches with many members can block the database (ee28dc7)
+  - a user with more than 10 emails stops the SCIM sync (#2048)
 
-  - group custom claims with many values can block the database (2cd43f6)
+  - signing out everywhere fails for users with very many grants (#2049)
 
-  - callback URLs without a path match every path of the host (5583745)
+  - a very long LDAP email stops the sync for everyone on Postgres (#2051)
+
+  - an LDAP group name that is already taken stops the sync (#2053)
+
+  - login codes still work after signing a user out everywhere (#2058)
+
+  - the device code consent page does not mention the other device (#2059)
 
   - …
 
 
-  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v3.4.0
+  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v3.5.0
 
 developer: Pocket ID
 website: https://pocket-id.org/
