@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: Kener
-version: "4.3.8"
+version: "4.3.11"
 tagline: A stunning, modern status page for your services
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-kener/icon.png
 description: >-
@@ -43,20 +43,18 @@ description: >-
 
   Note: Storage grows with monitor history
 releaseNotes: >-
-  - Kener has a new menu item, Log out everywhere. It ends all your sessions, in every browser and on every device. If you come from v4.3.7, this upgrade signs nobody out.
+  - Kener now stops old password reset links after a deactivation or Log out everywhere, and asks for triggers.read to link a trigger to an alert.
 
-  - Log out still ends the session in that browser only. API keys keep working.
+  - A password reset link that was sent before a deactivation, an activation or Log out everywhere of the user no longer works, also after the user is active again. Ask for a new link with Forgot Password.
 
-  - Deactivating a user ends their sessions for good. If you activate the user again, they must sign in again.
+  - A user with alerts.write and without triggers.read can no longer link another trigger to an alert configuration. The server refuses it with 403. The built-in roles are not affected.
 
-  - At the start, Kener adds the column users.session_version to the database by itself. If you go back to v4.3.7, sessions that v4.3.8 ended work again there.
+  - There is no database migration. From v4.3.10, there is nothing to do, except for an unused reset link or a custom role that must link triggers.
 
-  - If you come from v4.3.6 or earlier, first read What to do for v4.3.7, because it has a step before the upgrade.
-
-  - Upgrade now and follow What to do in the changelog.
+  - Upgrade and follow What to do in the changelog.
 
 
-  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.3.8
+  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.3.11
 
 developer: Raj Nandan Sharma
 website: https://kener.ing/
