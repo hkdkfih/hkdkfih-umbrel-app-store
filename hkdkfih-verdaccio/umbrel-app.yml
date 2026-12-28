@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: developer
 name: Verdaccio
-version: "7.2.0"
+version: "7.2.1"
 tagline: A lightweight private npm proxy registry
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-verdaccio/icon.png
 description: >-
@@ -43,37 +43,33 @@ description: >-
 
   Note: Storage grows with every package you publish or cache from npmjs.org
 releaseNotes: >-
-  Minor Changes
+  Security
+
+
+  - This release includes the fixes for the following security reports:
+
+  - GHSA-jjr9-mxvg-prvc: @verdaccio/store
+
+  - GHSA-7ph4-x2qp-32w6: @verdaccio/auth, @verdaccio/web
+
+  - GHSA-vvw6-78pr-qg9r: @verdaccio/store, @verdaccio/tarball
+
+  - GHSA-xr92-2vqw-7fgj: @verdaccio/auth, @verdaccio/signature
+
+
+  Patch Changes
 
 
   - Update the @verdaccio/* modules to the next-9 npm dist-tag.
 
-  - Minor changes
+  - Patch changes
 
-  - @verdaccio/config, @verdaccio/store: Sign locally published packages with an operator-provided EC P-256 key so they ()
-
-  - can be verified with npm audit signatures.
-
-  - Enable flags.signatures and configure a PEM file path in security.signing.key.
-
-  - Verdaccio computes SHA-512 integrity from each published tarball, rejects
-
-  - mismatched client checksums before saving the version, and creates the registry
-
-  - signature, including when approving staged publications. It exposes its public
-
-  - keys ahead of uplink keys at /-/npm/v1/keys. Uplink versions retain their
-
-  - original signatures. Publication behavior is unchanged without the flag or key;
-
-  - a security.signing section configured while the flag is off is ignored and
-
-  - reported with a warning at startup.
+  - @verdaccio/config, @verdaccio/logger: Fix the registry process being terminated by SIGUSR2 when it logs to a file in pretty or pretty-timestamped format. ()
 
   - …
 
 
-  Full release notes: https://github.com/verdaccio/verdaccio/releases/tag/v7.2.0
+  Full release notes: https://github.com/verdaccio/verdaccio/releases/tag/v7.2.1
 
 developer: Verdaccio contributors
 website: https://verdaccio.org/
