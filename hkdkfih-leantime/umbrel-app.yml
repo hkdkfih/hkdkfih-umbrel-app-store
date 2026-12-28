@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Leantime
-version: "3.19.0"
+version: "3.19.1"
 tagline: Project management for the rest of us
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-leantime/icon.png
 description: >-
@@ -31,26 +31,29 @@ description: >-
 
   Storage: 2 GB → 10 GB
 releaseNotes: >-
-  Version: 3.19.0
+  Version: 3.19.1
 
 
-  Move in from the tool you use now
+  - Dates that stay on the day you picked, a quicker My Work and To-Do board, and reports that show what was reached. If you use one of the plugins listed at the end of the Upgrade Notes, update it at the same time.
 
 
-  - Drop an export into Leantime and it recognises the tool, matches the columns and tells you which menu to use for the export.
+  New Features
 
-  - Trello: the board's JSON or CSV export. The board becomes its project, its lists become statuses or milestones, and archived cards come in archived (#4289, #4312, #4291, #4504).
 
-  - Asana, ClickUp and monday.com: with subtasks and completed work. monday.com's groups aren't imported (#4292, #4298, #4299).
+  - Install a bundle in one go - Paste a bundle's key once under Plugins > Manage and press "Install all". "Turn on all" then turns on the plugins you just installed. It leaves out Advanced Authentication, CalDAV and the MCP Server, which affect your whole team, and says so. An install that gets cut off is tried once more by itself (#4521, #4523)
 
-  - Microsoft Planner and To Do: with tags saved the way Leantime searches them .
+  - My To-Dos: back to due date order - After you drag to-dos into your own order, the Group By menu has "Sort by due date" to clear it
 
-  - Less to fix by hand: add a file's statuses to the project or use one status for all, add the file's people to the project's team, and name a new project after the board or plan it came from (#4290, #4507, #4508).
+
+  Improvements
+
+
+  - Save stays in view on phones - In the to-do window, Save and Save & Close stay at the bottom of the screen
 
   - …
 
 
-  Full release notes: https://github.com/Leantime/leantime/releases/tag/v3.19.0
+  Full release notes: https://github.com/Leantime/leantime/releases/tag/v3.19.1
 
 developer: Leantime
 website: https://leantime.io/
