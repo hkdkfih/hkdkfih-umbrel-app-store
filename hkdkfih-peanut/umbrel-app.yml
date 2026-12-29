@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: PeaNUT
-version: "6.4.0"
+version: "6.5.0"
 tagline: A tiny dashboard for your UPS
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-peanut/icon.png
 description: >-
@@ -37,18 +37,14 @@ description: >-
 
   Note: Needs a NUT server your UPS is connected to
 releaseNotes: >-
-  - Show the clients connected to a UPS on its device page
+  - Show zero input and output voltage on the volts chart
 
-  - Check the token and bucket in the InfluxDB connection test
+  - Require authenticated session in privileged Server Actions
 
-  - Require authentication for /api/ws unless auth is disabled
-
-  - Return HTTP 401 for failed credentials sign-ins
-
-  - Add Arabic (ar) translation with right-to-left layout
+  - Write one InfluxDB point per field so a type conflict doesn't drop the whole sample
 
 
-  Full release notes: https://github.com/Brandawg93/PeaNUT/releases/tag/v6.4.0
+  Full release notes: https://github.com/Brandawg93/PeaNUT/releases/tag/v6.5.0
 
 developer: Brandawg93
 website: https://github.com/Brandawg93/PeaNUT
