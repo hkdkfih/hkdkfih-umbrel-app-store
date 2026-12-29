@@ -13,7 +13,7 @@ services:
       PROXY_AUTH_BLACKLIST: "/,/login,/login/*,/logout,/create-admin,/create-user,/settings,/admin,/admin/*,/stats,/reset-password,/reset-password/*,/verify/*,/verify-email/*,/confirm-*,/add-domain,/add-domain-form,/link/*,/get-report-email,/get-support-email,/api/auth/*,/api/v2/auth/*"
 
   server:
-    image: kutt/kutt:v3.2.9@sha256:6cc2f35fb01e777ce123684fe29c10e3c10500dd69dbe5af387153e70c9d5aa8
+    image: kutt/kutt:v3.2.10@sha256:17b447cf8541ce42ea25a928c24dec95fdfbdbeb59f8c302590b7674058eb93b
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m
