@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Calibre-Web Automated
-version: "4.0.8"
+version: "5.0.0"
 tagline: Calibre-Web with automatic ingest, conversion and metadata
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-calibre-web-automated/icon.png
 description: >-
@@ -47,7 +47,19 @@ description: >-
   Storage: 3 GB → 20 GB
 
   Note: Storage grows with your library
-releaseNotes: ""
+releaseNotes: >-
+  - Hi everyone, it’s been a while :)
+
+  - On the surface it was a relatively slow year for Calibre-Web Automated, but behind the scenes it’s been one of its busiest. A complete overhaul was something I’d been meaning to do for so long due to the dated systems & appearance the project inherited from Calibre-Web, but such a massive undertaking was always going to be an ENORMOUS & complex task.
+
+  - That’s why some of you may have noticed that I took a little step back from the project this year. I needed the space & time to get CWA back to a place where I was proud of it, and to make its eventual return as rewarding as possible for all of you.
+
+  - I’ve put so much time, blood, sweat and tears into this update, and I’m so excited to finally be able to share it with you all! Enjoy!
+
+  - …
+
+
+  Full release notes: https://github.com/crocodilestick/Calibre-Web-Automated/releases/tag/v5.0.0
 
 developer: crocodilestick
 website: https://github.com/crocodilestick/Calibre-Web-Automated
