@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "14.07"
+version: "14.11"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,18 +47,20 @@ releaseNotes: >-
   In short
 
 
-  - The Yiddish Board View menu and related help now use the same
+  - Board search now finds matching cards on large boards without
 
-  - Yiddish name. The translation checker accepts the standalone 3D label.
+  - filtering first. Full releases now publish the standard WeKan package to the
 
-  - The build menus put Git commands under 1 and release shortcuts under 6.
+  - Sandstorm App Market and submit the Docker version to the UCS App
+
+  - Center for review.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v14.07
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v14.11
 
 developer: WeKan Team
 website: https://wekan.fi/
