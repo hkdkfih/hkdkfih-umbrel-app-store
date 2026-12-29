@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: ai
 name: SillyTavern
-version: "1.20.1"
+version: "1.20.2"
 tagline: LLM frontend for power users
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-sillytavern/icon.png
 description: >-
@@ -38,25 +38,31 @@ description: >-
 
   Note: AI models run elsewhere (API or Ollama)
 releaseNotes: >-
-  SillyTavern 1.20.1
+  SillyTavern 1.20.2
 
 
-  - Fixes an error that stopped the update to 1.20.0 on some systems. There are no other changes since 1.20.0.
+  - Fixes the error "Chat integrity check failed while saving the file", which appeared on every save for some users since 1.20.0. This release also contains security fixes. Updating is recommended for everyone.
 
 
   Bug Fixes
 
 
-  - Fixed updates stopping with unable to create symlink .claude/skills: Permission denied.
+  - Fixed the error "Chat integrity check failed while saving the file" when only the time stamps of a chat file changed, for example through antivirus software, backup tools or file sync.
 
-  - If your update already stopped with this error, run these commands in the SillyTavern folder. Use staging instead of release if you are on that branch. Your chats, characters and settings are kept. Changes you made to SillyTavern's own files are lost.
+  - Docker: chats and settings can be saved again on hosts with a Linux kernel older than 6.9.
 
-  - git fetch
+  - Group chats keep the options of a background generation and of a dry run for a selected character.
 
-  - git reset --hard origin/release
+  - TTS with Narrate by paragraphs skips tagged blocks and regex matches that span several lines.
+
+  - A video background is not uploaded when the Video Background Loader extension is missing.
+
+  - Reading or listing local variables no longer changes the chat.
+
+  - …
 
 
-  Full release notes: https://github.com/SillyTavern/SillyTavern/releases/tag/1.20.1
+  Full release notes: https://github.com/SillyTavern/SillyTavern/releases/tag/1.20.2
 
 developer: SillyTavern
 website: https://sillytavern.app/
