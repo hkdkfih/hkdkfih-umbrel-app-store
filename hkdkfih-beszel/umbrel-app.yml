@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: Beszel
-version: "0.21.2"
+version: "0.22.0"
 tagline: Lightweight server monitoring with history and alerts
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-beszel/icon.png
 description: >-
@@ -36,34 +36,30 @@ description: >-
 
   Storage: 200 MB → 2 GB
 releaseNotes: >-
-  - Add an actions menu with alert settings to the system detail page
+  - Add an opt-in MCP server with read-only monitoring tools (#2816, #2875, #3031)
 
-  - Add FAN_SENSORS to include or exclude fan sensors
+  - Add Proxmox VE guest monitoring, with charts for running VMs and LXC containers and a guests table, enabled with PROXMOX_TOKEN
 
-  - Add styled HTML alert emails
+  - Add tags for systems
 
-  - Add no_self_update build tag to disable hub and agent self-updates
+  - Add filtering and grouping of containers by Docker stack or Compose project (#2826, #3097)
 
-  - Add warnings for missing automatic login users and trusted proxy configuration (#2824, #2812)
+  - Add opt-in reporting of stopped, exited, and paused Docker containers with DOCKER_STOPPED_CONTAINERS=true, with a status dot for each container's state
 
-  - Add video encode/decode engine usage to GPU metrics when using nvtop
+  - Add alert for pending package updates, for normal updates, security updates or both
 
-  - Limit sign-in attempts to 10 per minute per address
+  - Add a disk I/O chart and Disk Read / Disk Write table columns for containers
 
-  - Improve GPU collection retries and back off slow or repeatedly failing reads (#2705, #2687, #2709, #2656)
+  - Add inode usage charts and alerts
 
-  - Fix hub crashes caused by null entries in agent data
+  - Add alert for system reboots
 
-  - Fix agent health checks incorrectly reporting disconnected agents as healthy
-
-  - Fix agent connections timing out while waiting for a slow hub
-
-  - Fix container requests being canceled by requests for other systems
+  - Add an API keys settings page
 
   - …
 
 
-  Full release notes: https://github.com/henrygd/beszel/releases/tag/v0.21.2
+  Full release notes: https://github.com/henrygd/beszel/releases/tag/v0.22.0
 
 developer: henrygd
 website: https://beszel.dev/
