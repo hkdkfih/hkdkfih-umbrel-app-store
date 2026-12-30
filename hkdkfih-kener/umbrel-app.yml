@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: Kener
-version: "4.3.11"
+version: "4.4.0"
 tagline: A stunning, modern status page for your services
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-kener/icon.png
 description: >-
@@ -43,18 +43,22 @@ description: >-
 
   Note: Storage grows with monitor history
 releaseNotes: >-
-  - Kener now stops old password reset links after a deactivation or Log out everywhere, and asks for triggers.read to link a trigger to an alert.
+  - Kener now has updates on maintenance events, and webhook triggers can check the response body.
 
-  - A password reset link that was sent before a deactivation, an activation or Log out everywhere of the user no longer works, also after the user is active again. Ask for a new link with Forgot Password.
+  - Post updates on a maintenance event while the work goes on, in the dashboard or with the API. Visitors see them on the maintenance page, on the maintenance cards and in the RSS feed.
 
-  - A user with alerts.write and without triggers.read can no longer link another trigger to an alert configuration. The server refuses it with 403. The built-in roles are not affected.
+  - Each new update on an active maintenance that visitors can see sends an email to the maintenance subscribers. No setting stops it.
 
-  - There is no database migration. From v4.3.10, there is nothing to do, except for an unused reset link or a custom role that must link triggers.
+  - A webhook trigger has the new optional field Response must contain. It finds requests that an API refuses with HTTP 200. The docs have an example for seven.io SMS.
 
-  - Upgrade and follow What to do in the changelog.
+  - A new date or duration on a one-time maintenance keeps the event and its page address. Links in maintenance emails open the correct event.
+
+  - There is one database migration, which runs at the start. From v4.3.11, there is nothing to do.
+
+  - …
 
 
-  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.3.11
+  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.4.0
 
 developer: Raj Nandan Sharma
 website: https://kener.ing/
