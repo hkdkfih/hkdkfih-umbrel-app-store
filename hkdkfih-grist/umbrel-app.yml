@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Grist
-version: "1.7.23"
+version: "1.7.24"
 tagline: The evolution of spreadsheets
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-grist/icon.png
 description: >-
@@ -40,7 +40,7 @@ releaseNotes: >-
   New features
 
 
-  - Math in Markdown cells. Markdown cells show LaTeX as typeset math, inline as $...$ or on its own line as $$...$$. Chemical formulas such as $\ce{H2O}$ work too, and screen readers can read the result
+  - Sign out everywhere else. A new button on the Account page signs you out of Grist on all your other browsers and devices, for example after a lost laptop. Install admins can do the same for any user with POST /api/users/:userId/reset-sessions
 
 
   Improvements
@@ -48,30 +48,22 @@ releaseNotes: >-
 
   - UI/UX
 
-  - Column lists in the right panel get a filter box when there are more than 10 columns. Contributed
+  - Ctrl+Shift+F (Cmd+Shift+F on Mac) maximizes the active widget, and pressing it again restores it, which helps on a small screen. Contributed
 
-  - Conditional style formulas can be edited in the expanded formula editor. Contributed
+  - Typing or pasting a date in a format other than its column's is faster
 
-  - Custom widgets
+  - Assistant
 
-  - Widgets made with the Widget Creator can now print themselves and show alert() and confirm() dialogs
+  - The AI assistant can be turned off for everyone on a site, in "Site settings", or "Account settings" for a personal site
 
-  - Small custom widgets no longer scroll sideways. Contributed
+  - Security
 
-  - Suggestions
-
-  - Accepting a suggestion applies all of its changes or none, and references to rows it adds point to the right rows
-
-  - Accessibility
-
-  - Keyboard focus stays in a side panel after changing something there, such as a widget's title. Contributed
-
-  - Sharing
+  - People whose only access to a document is through public sharing can no longer change its structure, such as tables, columns or pages, whatever the access rules say. They can still view or edit data as shared, and can make a copy and change that
 
   - …
 
 
-  Full release notes: https://github.com/gristlabs/grist-core/releases/tag/v1.7.23
+  Full release notes: https://github.com/gristlabs/grist-core/releases/tag/v1.7.24
 
 developer: Grist Labs
 website: https://www.getgrist.com/
