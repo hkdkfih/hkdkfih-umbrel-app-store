@@ -9,7 +9,7 @@ environment:
     note: Cron expression for automatic tests, for example "0 */2 * * *" for every two hours.
 category: networking
 name: Speedtest Tracker
-version: "1.17.0"
+version: "1.18.0"
 tagline: Keep an eye on your internet speed
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-speedtest-tracker/icon.png
 description: >-
@@ -38,20 +38,16 @@ description: >-
 
   Note: Each test uses your full bandwidth for a few seconds
 releaseNotes: >-
-  - task: polish readme
+  - task: collapse deprecated channels
 
-  - task: update boost gitignore and config file
+  - fix: standardize validation error responses and API response structure
 
-  - fix: update error messages for JSON acceptance in API responses
+  - feat: add mcp server (read-only)
 
-  - fix: enhance result ID validation in API endpoints
-
-  - feat: implement legacy API brownout
-
-  - release: v1.17.0
+  - release: v1.18.0
 
 
-  Full release notes: https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.17.0
+  Full release notes: https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.18.0
 
 developer: Alex Justesen
 website: https://docs.speedtest-tracker.dev/

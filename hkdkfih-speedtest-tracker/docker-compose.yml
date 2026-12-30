@@ -7,7 +7,7 @@ services:
       APP_PORT: 80
 
   server:
-    image: ghcr.io/linuxserver/speedtest-tracker:1.17.0@sha256:3f3a5ad975afdc6eb9f85f2b8837b6fc8a785fddb4588f61021e63f12c298037
+    image: ghcr.io/linuxserver/speedtest-tracker:1.18.0@sha256:a46e1e0869bfe4b793560218b82a31619e6f770b86808f0a4e4903d1960fb1a1
     restart: on-failure
     stop_grace_period: 1m
     environment:
