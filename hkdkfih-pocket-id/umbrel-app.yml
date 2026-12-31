@@ -12,7 +12,7 @@ environment:
       work on this address. Change it if you use a Tailscale or reverse-proxy domain.
 category: networking
 name: Pocket ID
-version: "3.5.0"
+version: "3.6.0"
 tagline: Passkey sign-in for all your self-hosted apps
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-pocket-id/icon.png
 description: >-
@@ -59,40 +59,45 @@ description: >-
 
   Note: Needs HTTPS with a trusted certificate for passkeys
 releaseNotes: >-
-  - This release contains many security related fixes, found with LLMs. All the findings don't have a big impact but in the age of AI supported attacks it's better to be safe than sorry. One advisory has been published.
-
-
   Features
 
 
-  - add a token revocation endpoint (3cb7b41)
+  - add ability to move to a new domain without losing passkeys (#2084)
+
+  - add support for token exchange (RFC 8693) (814315d)
+
+  - add squircle corners option (#2070)
+
+  - add link previews (f553c6b)
+
+  - add square logo for home screens and link previews (92da679)
 
 
   Bug Fixes
 
 
-  - show new API keys on a single line (d41e9e8)
+  - failed page loads could crash the server (9980e83)
 
-  - members of an LDAP group with an invalid name are no longer synced (#2052)
+  - unpack each frontend asset only once (1ed9fe8)
 
-  - signup links can add users to any group with only users:invite (#2056)
+  - refuse form submissions from signed-out browsers too (a440332)
 
-  - a user with more than 10 emails stops the SCIM sync (#2048)
+  - refuse huge RSA keys in federated client assertions (4b2a439)
 
-  - signing out everywhere fails for users with very many grants (#2049)
+  - logout with an outdated ID token didn't end the grant (9caac2f)
 
-  - a very long LDAP email stops the sync for everyone on Postgres (#2051)
+  - name metadata document clients by their host on the sign-out page (0e59d40)
 
-  - an LDAP group name that is already taken stops the sync (#2053)
+  - adding many groups to a client could block all writes (b39727f)
 
-  - login codes still work after signing a user out everywhere (#2058)
+  - a consent revoked during sign-in was granted again without asking (f30c59a)
 
-  - the device code consent page does not mention the other device (#2059)
+  - bound the stored size of every authorization request (fc86950)
 
   - …
 
 
-  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v3.5.0
+  Full release notes: https://github.com/pocket-id/pocket-id/releases/tag/v3.6.0
 
 developer: Pocket ID
 website: https://pocket-id.org/
