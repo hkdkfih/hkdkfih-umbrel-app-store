@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: Apprise API
-version: "2.4.0"
+version: "2.5.0"
 tagline: Send notifications to 100+ services from one API
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-apprise-api/icon.png
 description: >-
@@ -31,34 +31,20 @@ description: >-
 
   Storage: 200 MB → 500 MB
 releaseNotes: >-
-  - Apprise API v2.4.0 introduces several improvements to the web interface, including a new Privacy Mode, improvements to scheduled reminders, and general UI refinements. The calendar interface has also been upgraded to FullCalendar v7.1.5.
+  - With v2.5.0, Apprise API is officially becoming Apprise Server! :tada:
 
-  - This release complements Apprise v2.4.0, which introduces several new notification services and numerous reliability improvements.
+  - The new branding better reflects what the project has evolved into. While the REST API remains a core component, Apprise Server has grown to offer a web interface, notification URL Builder, scheduled reminders, and more.
 
-  - Note: With the introduction of IPP and CUPS printer support in Apprise v2.4.0, the ipp:// and cups:// schemas are blocked by default in Apprise API as a precautionary measure.
+  - This release introduces Nudges, extending the existing reminder functionality by allowing notifications to be scheduled before and/or after a reminder occurs. Want to receive a notification 1 day before an event, another 10 minutes before, and a follow-up 15 minutes afterwards? Now you can!
 
+  - The URL Builder has also received improvements to its field validation, along with a more intuitive reminder editing experience.
 
-  lady_beetle: Bugfixes
-
-
-  - Corrected reminder scheduling to start on the next full hour and accept plain form fields in
-
-  - General code cleanup and bugfixes in
-
-
-  bulb: Features
-
-
-  - Improved web interface and overall user experience in
-
-  - Added Privacy Mode to the web interface in
-
-  - scheduler rests in a small process when nothing is scheduled
+  - This release complements Apprise v2.5.0, bringing the total number of supported notification services to 224! :rocket:
 
   - …
 
 
-  Full release notes: https://github.com/caronc/apprise-api/releases/tag/v2.4.0
+  Full release notes: https://github.com/caronc/apprise-api/releases/tag/v2.5.0
 
 developer: Chris Caron
 website: https://github.com/caronc/apprise-api
