@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: Kener
-version: "4.4.0"
+version: "4.4.1"
 tagline: A stunning, modern status page for your services
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-kener/icon.png
 description: >-
@@ -43,22 +43,26 @@ description: >-
 
   Note: Storage grows with monitor history
 releaseNotes: >-
-  - Kener now has updates on maintenance events, and webhook triggers can check the response body.
+  - Kener v4.4.1 is a small release with fixes for alert emails and the docs site.
 
-  - Post updates on a maintenance event while the work goes on, in the dashboard or with the API. Visitors see them on the maintenance page, on the maintenance cards and in the RSS feed.
+  - The plain-text part of alert emails no longer shows codes such as &#39; or the CSS of the template. Each block is on its own line.
 
-  - Each new update on an active maintenance that visitors can see sends an email to the maintenance subscribers. No setting stops it.
+  - The docs site works under a base path: links, images and the Markdown buttons now include KENER_BASE_PATH.
 
-  - A webhook trigger has the new optional field Response must contain. It finds requests that an API refuses with HTTP 200. The docs have an example for seven.io SMS.
+  - The v4 docs no longer link to pages that do not exist, and the API authentication page is back in the sidebar.
 
-  - A new date or duration on a one-time maintenance keeps the event and its page address. Links in maintenance emails open the correct event.
+  - There is no database migration. From v4.4.0, there is nothing to do.
 
-  - There is one database migration, which runs at the start. From v4.3.11, there is nothing to do.
+  - The release images do not include the docs site, so the docs fixes do not change them.
 
-  - …
+  - If you come from v4.3.11 or earlier, first read the box at the top of the v4.4.0 changelog. For all the changes, see the v4.4.1 changelog.
+
+  - fix: base path in docs links, readable text in alert emails
+
+  - fix(docs): stop links to v4 docs pages that do not exist
 
 
-  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.4.0
+  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.4.1
 
 developer: Raj Nandan Sharma
 website: https://kener.ing/
