@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "14.16"
+version: "14.23"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,22 +47,30 @@ releaseNotes: >-
   In short
 
 
-  - WeKan checks whole-list edits, deletions and restores against
+  - Edit Apple Freeform and Confluence Whiteboard PDFs
 
-  - the same access policy in Meteor. Archived and deleted boards refuse these
+  - on WeKan cards. Import Hacker News discussions with nested replies.
 
-  - changes. WeLite and WeNe can now generate card settings from the same
+  - Bring Confluence Cloud database entries into WeKan as cards.
 
-  - field definitions as WeKan. A stale comment form no longer causes
+  - Import spaces, sync page text and
 
-  - WeKan to disable the account after a card moves to another board.
+  - export cards as new pages. Choose a product once, then select the
+
+  - import method.
+
+  - You can paste a Jira Cloud board link and use one sign-in for projects
+
+  - and attachments. The new Hierarchy view shows epics, tasks and
+
+  - subtasks in an expandable tree.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v14.16
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v14.23
 
 developer: WeKan Team
 website: https://wekan.fi/
