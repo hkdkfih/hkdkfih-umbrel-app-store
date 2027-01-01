@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "14.23"
+version: "14.27"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,30 +47,16 @@ releaseNotes: >-
   In short
 
 
-  - Edit Apple Freeform and Confluence Whiteboard PDFs
+  - Windows desktop builds now use the Lazarus menu controls
 
-  - on WeKan cards. Import Hacker News discussions with nested replies.
-
-  - Bring Confluence Cloud database entries into WeKan as cards.
-
-  - Import spaces, sync page text and
-
-  - export cards as new pages. Choose a product once, then select the
-
-  - import method.
-
-  - You can paste a Jira Cloud board link and use one sign-in for projects
-
-  - and attachments. The new Hierarchy view shows epics, tasks and
-
-  - subtasks in an expandable tree.
+  - for both Node.js and Bun bundles.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v14.23
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v14.27
 
 developer: WeKan Team
 website: https://wekan.fi/
