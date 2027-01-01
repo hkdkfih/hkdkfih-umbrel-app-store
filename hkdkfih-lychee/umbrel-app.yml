@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: media
 name: Lychee
-version: "8.0.0"
+version: "8.0.1"
 tagline: A great looking and easy-to-use photo management system
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-lychee/icon.png
 description: >-
@@ -47,42 +47,40 @@ releaseNotes: >-
   🏕 Features
 
 
-  - [cs] Use === null over is_null() and compare value on the right
+  - Fixes wrong and missing Vietnamese translations
 
-  - feat(v8): album comments (Pro)
+  - fix(ghostbuster): keep watermarked copies, album tracks and face crops
 
-  - fix(policy): require unlock before public upload grant
+  - fix(ui): map icon on album load, year grouping and double submit in v8
 
-  - fix(statistics): limit album statistics to browsable sub-albums
+  - feat(watermark): pick a light or dark watermark per photo (Feature 140)
 
-  - feat(download): let downloads follow the full photo access
+  - feat: list photos and images in the sitemap (Feature 141)
 
-  - fix(download): minor
+  - fix(watermark): load the preview settings when the page is opened directly
 
-  - fix(album): keep or remove the album password as the switch shows
+  - fix(album): show the cover of a password album to its owner and admins
 
-  - fix(people): keep long person names within their card
+  - [code-quality] Apply Rector rules from rector.php to new code
 
-  - fix: address issues found by testing the v8 UI
+  - [code-quality] Remove comments that repeat the class name
 
-  - Translations update from LycheeOrg - Weblate
+  - [types] Add types to class constants
 
-  - [cs] Put each argument on its own line in multiline calls, indent chained calls
+  - [php] Add readonly to private properties and classes
 
-  - fix: address more issues found by testing the v8 UI
+  - [php] Use array_any() instead of foreach
 
-  - feat(insights): public insights page (SE)
+  - [php] Use first class callables
 
-  - Edit a photo's GPS position from the edit form
+  - [rector] Read PHP version from composer.json
 
-  - Fix Dockerfile
-
-  - [code-quality] Use self for own class references
+  - Rectorify
 
   - …
 
 
-  Full release notes: https://github.com/LycheeOrg/Lychee/releases/tag/v8.0.0
+  Full release notes: https://github.com/LycheeOrg/Lychee/releases/tag/v8.0.1
 
 developer: LycheeOrg
 website: https://lycheeorg.dev/
