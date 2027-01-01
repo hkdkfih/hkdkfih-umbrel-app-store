@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Dashy
-version: "4.10.0"
+version: "4.11.0"
 tagline: A self-hostable personal dashboard for your homelab
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-dashy/icon.png
 description: >-
@@ -34,50 +34,52 @@ releaseNotes: >-
   ✨ New Features
 
 
-  - Set color for item icons, without applying it to icon text
+  - Adds custom colors for sub-item groups
+
+  - Support for env var headers in status check config
+
+  - Minecraft widget: Add selectable status API, with MCAPI.TR and latency
 
 
   🦋 Bug Fixes
 
 
-  - Fixes NextCloud widget crash on tralsation
+  - No status check OIDC guest
 
-  - fix: accept IPv6 connections by default
+  - Fix search status recheck for hidden items
 
-  - Fix workspace header and search
+  - Fixes No Search Results message when a section has widgets
 
-  - Security fix for when using auth headers with lookalike origins
+  - Fixes Custom List widget not sorting items by date
 
-  - Fix theme flash and sub-page styles
+  - Fixes Atom feed links when rel is omitted
 
-  - Fixes OIDC re-login losing the requested page
+  - Fix Public Holidays widget failing when lang is unset or unmatched
 
-  - Fixes header auth for unlisted users
+  - Fixes Glances widgets for V5 API
 
-  - Fixes a slow sub-page load replacing the page navigated to
-
-  - Fixes basic auth env placeholders
+  - Reject non-JSON bodies on REST API writes
 
 
   🌐 Localization
 
 
-  - Update Azerbaijani (az) workspace and video labels
+  - Add missing zh-CN workspace translations
+
+  - Add missing zh-TW translations
+
+  - Add missing Japanese translations for the debug section
+
+  - Add missing Arabic workspace strings and fix mistranslations
+
+  - Adds missing Italian translations
+
+  - Adds Vietnamese (vi) translation
+
+  - …
 
 
-  📕 Documentation
-
-
-  - Update widgets.md | fix sabnzbd docu
-
-
-  🛠️ Build, CI and Refactors
-
-
-  📦 Dependencies
-
-
-  Full release notes: https://github.com/lissy93/dashy/releases/tag/4.10.0
+  Full release notes: https://github.com/lissy93/dashy/releases/tag/4.11.0
 
 developer: Alicia Sykes
 website: https://dashy.to/
