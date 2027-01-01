@@ -10,7 +10,7 @@ environment:
     note: IANA time zone used for charging plans and dynamic tariffs, such as Europe/London or America/New_York.
 category: automation
 name: evcc
-version: "0.321.1"
+version: "0.322.0"
 tagline: Solar charging for your electric vehicle
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-evcc/icon.png
 description: >-
@@ -47,23 +47,43 @@ description: >-
 
   Storage: 200 MB → 1 GB
 releaseNotes: >-
-  Other Changes ☀️
+  Breaking Changes 🚨
 
 
-  - Circuit: time out phase currents on power read failure
+  - Deye 3p hybrid: fix grid charging by using time of use programs
 
-  - Vehicle (Subaru): update API headers and client version
+  - Forecast: publish adjusted solar forecast
 
-  - Zaptec: use documented token endpoint instead of OIDC discovery
+  - Forecast: publish solar timeseries separately from solar details
+
+  - Forecast: solar energy for every forecast day
+
+  - FoxESS: don't write battery soc limits
+
+  - Huawei SCharger: remove unsupported template
+
+  - Meter: remove curtailment in favour of curtailer devices
+
+  - Raedian: align with ABB driver, add status reason
+
+  - Sungrow iHM: remove incomplete pv and battery usage
+
+  - Tariff zones: apply the last matching zone
+
+  - Templates: add missing numeric param types
+
+  - Templates: validate numeric param values
 
 
-  Bug Fixes 🐞
+  What it means for you
 
 
-  - EU Data Act: fix login after identity kit 2.0 change
+  - Most users can update without doing anything. Look closer if you use fixed price zones, curtailment, a Deye, FoxESS, Sungrow iHM, Raedian or Huawei SCharger device, or read the solar forecast through the API, MQTT or the mobile app.
+
+  - …
 
 
-  Full release notes: https://github.com/evcc-io/evcc/releases/tag/0.321.1
+  Full release notes: https://github.com/evcc-io/evcc/releases/tag/0.322.0
 
 developer: evcc.io
 website: https://evcc.io/
