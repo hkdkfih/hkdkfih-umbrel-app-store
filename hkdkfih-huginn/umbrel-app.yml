@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: Huginn
-version: "2026.12.26"
+version: "2027.01.01"
 tagline: Build agents that monitor and act on your behalf
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-huginn/icon.png
 description: >-
@@ -31,25 +31,25 @@ description: >-
 
   Storage: 2 GB → 10 GB
 releaseNotes: >-
-  Docker images
+  Security and dependencies
 
 
-  - Production images now ship precompiled assets and both database adapters. Node.js and compilers stay in the build stages. In local arm64 builds, the single-process image was about 31% smaller and the multi-process image about 20% smaller than the previous GHCR images.
-
-  - Images use pinned build inputs and include SBOMs and build provenance for amd64 and arm64. GitHub artifact attestations sign the image digests, and the release workflow verifies and tests the images by digest before tagging them.
-
-  - The multi-process image now has a web health check. The Docker examples use user-defined networks.
+  - Update Rubyzip to 3.10.1 for four security fixes and PDF Reader to 2.18.0 for stricter input checks. Refresh other Ruby and npm dependencies.
 
 
   Agent changes
 
 
-  - CSV Agent keeps values under their headers and leaves missing values blank. Without use_fields, it includes every field in the batch. Set use_fields to keep the same columns across exports. Upgrade notes
+  - OpenAI image generation defaults to GPT Image 2.6 Sunburst, and file transcription defaults to GPT-Transcribe. GPT Image emits image_base64. Review the upgrade notes if you use DALL-E or Whisper.
+
+  - UserLocationAgent applies its accuracy and distance limits to webhook locations and uses the full coordinates to calculate distance. Existing limits can now cause webhook locations to be dropped.
+
+  - TriggerAgent rules support numbers and booleans in equality, membership, and regular expression checks. Existing rules using these values may match differently after upgrading.
 
   - …
 
 
-  Full release notes: https://github.com/huginn/huginn/releases/tag/v2026.12.26
+  Full release notes: https://github.com/huginn/huginn/releases/tag/v2027.01.01
 
 developer: Huginn
 website: https://github.com/huginn/huginn
