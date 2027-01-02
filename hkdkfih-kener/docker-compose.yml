@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_WHITELIST: "/ext/heartbeat/*,/api/*"
 
   web:
-    image: rajnandan1/kener:4.4.1@sha256:4d8ed10dc93422d7836c89440b5223992dd0d2dcafd2dbabb054ea7a7b852259
+    image: rajnandan1/kener:4.5.0@sha256:981d4179b48c803f114604e2e43ae9f6df7338b252cb306ee1b47278fadaa9f2
     # the image's "node" user is 1000:1000
     user: "1000:1000"
     restart: on-failure

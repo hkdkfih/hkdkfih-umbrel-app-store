@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: networking
 name: Kener
-version: "4.4.1"
+version: "4.5.0"
 tagline: A stunning, modern status page for your services
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-kener/icon.png
 description: >-
@@ -43,26 +43,20 @@ description: >-
 
   Note: Storage grows with monitor history
 releaseNotes: >-
-  - Kener v4.4.1 is a small release with fixes for alert emails and the docs site.
+  - Kener v4.5.0 adds an access token step for API monitors, a maintenance email template, and a test for monitors that are not saved yet.
 
-  - The plain-text part of alert emails no longer shows codes such as &#39; or the CSS of the template. Each block is on its own line.
+  - API monitors can get an access token before each check.
 
-  - The docs site works under a base path: links, images and the Markdown buttons now include KENER_BASE_PATH.
+  - Maintenance emails have their own maintenance_update template and a timezone setting. The template starts as a copy of your subscription_update template. Later changes to subscription_update do not change maintenance emails.
 
-  - The v4 docs no longer link to pages that do not exist, and the API authentication page is back in the sidebar.
+  - Test Monitor works before you create a monitor. Croatian is new, and mysql2 is updated to 3.27.0.
 
-  - There is no database migration. From v4.4.0, there is nothing to do.
+  - If a proxy ever refused a check of an API, Prometheus or Docker monitor, change the proxy password after the upgrade, because older stored check errors can contain it. Kener does not clean errors that are already stored.
 
-  - The release images do not include the docs site, so the docs fixes do not change them.
-
-  - If you come from v4.3.11 or earlier, first read the box at the top of the v4.4.0 changelog. For all the changes, see the v4.4.1 changelog.
-
-  - fix: base path in docs links, readable text in alert emails
-
-  - fix(docs): stop links to v4 docs pages that do not exist
+  - …
 
 
-  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.4.1
+  Full release notes: https://github.com/rajnandan1/kener/releases/tag/v4.5.0
 
 developer: Raj Nandan Sharma
 website: https://kener.ing/
