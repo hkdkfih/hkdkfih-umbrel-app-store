@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: WeKan
-version: "14.27"
+version: "14.34"
 tagline: Open source kanban boards for teams
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-wekan/icon.png
 description: >-
@@ -47,16 +47,18 @@ releaseNotes: >-
   In short
 
 
-  - Windows desktop builds now use the Lazarus menu controls
+  - Fix a startup crash in WeKan 14.33 that closed Sandstorm
 
-  - for both Node.js and Bun bundles.
+  - grains before a board could open. The product name cache now follows
+
+  - WRITABLE_PATH at startup and when an administrator renames the site.
 
   - Thanks to above GitHub users for their contributions.
 
   - More details at ChangeLog
 
 
-  Full release notes: https://github.com/wekan/wekan/releases/tag/v14.27
+  Full release notes: https://github.com/wekan/wekan/releases/tag/v14.34
 
 developer: WeKan Team
 website: https://wekan.fi/
