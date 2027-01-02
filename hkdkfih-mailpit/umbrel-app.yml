@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: developer
 name: Mailpit
-version: "1.35.1"
+version: "1.35.2"
 tagline: Catch and inspect emails sent by your apps
 icon: https://raw.githubusercontent.com/hkdkfih/hkdkfih-umbrel-app-store/master/gallery/hkdkfih-mailpit/icon.png
 description: >-
@@ -47,44 +47,54 @@ releaseNotes: >-
   Security
 
 
-  - Limit the size of rewritten proxied stylesheets
+  - Limit the length of media types which are parsed
+
+  - Limit the work of testing the CSS of HTML checks
+
+
+  Feature
+
+
+  - Light/dark mode toggle for HTML email previews
+
+  - Use the light/dark mode of the preview in HTML screenshots
+
+
+  Chore
+
+
+  - Sign release container images with keyless Cosign
+
+  - Clarify SMTP STARTTLS and implicit TLS options
+
+  - Update Go dependencies
+
+  - Update node dependencies
+
+  - Update Github Actions dependencies
 
 
   Fix
 
 
-  - Limit the styles which merging CSS adds to the elements in HTML checks
+  - Refuse unknown keys in the SMTP relay and forward configuration
 
-  - Limit how deeply message parts are nested and what linking inline images adds
+  - Do not read compiled recipient regexps from the relay configuration
 
-  - Refuse searches with terms which cannot be understood
+  - Return error on invalid larger:/smaller: sizes instead of text-searching them
 
-  - Limit how many plus-address tags of a message are looked at
+  - Refuse searches with a missing before: or after: date
 
-  - Quote the envelope sender of relayed and forwarded messages
+  - Include responsive images in HTML screenshots
 
-  - Do not keep a second copy of each message while it waits to be stored
+  - Update the auto theme when the OS switches between light and dark
 
-  - Only end message data with .
-
-  - Make the temporary database readable only by its user
-
-  - Limit SMTP connections from one address to 100
-
-  - Limit POP3 connections from one address to 100
-
-  - Forget a login made before STARTTLS
-
-  - Only offer PLAIN and LOGIN SMTP authentication inside TLS
-
-  - Do not log SMTP login credentials in verbose mode
-
-  - Do not hold up proxy requests while parsing message HTML for assets
+  - Screenshot delay in Safari and altered image addresses
 
   - …
 
 
-  Full release notes: https://github.com/axllent/mailpit/releases/tag/v1.35.1
+  Full release notes: https://github.com/axllent/mailpit/releases/tag/v1.35.2
 
 developer: Ralph Slooten
 website: https://mailpit.axllent.org/
